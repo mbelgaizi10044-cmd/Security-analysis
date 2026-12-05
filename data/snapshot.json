@@ -1,5 +1,5 @@
 {
- "exportedAt": 1796480459900,
+ "exportedAt": 1796484068702,
  "source": "ACIS Security Analysis (Claude artifact)",
  "news": [
   {
@@ -3831,6 +3831,28 @@
    "updatedAt": 1795191833752
   },
   {
+   "id": "o3koyo7xaph4neju7x2n",
+   "affectsDubai": false,
+   "attachments": [],
+   "auto": "live",
+   "category": "terror",
+   "country": "PK",
+   "createdAt": 1796480528453,
+   "date": "2026-12-05",
+   "dubaiNoteAr": "",
+   "dubaiNoteEn": "",
+   "headlineAr": "القوات الأمنية تؤمّن أكثر من 950 شخصاً بعد هجوم ريكو ديك ولا يزال نحو عشرين رهينة محتجزين",
+   "headlineEn": "Security forces secure over 950 people after Reko Diq attack; about two dozen hostages still held",
+   "link": "https://www.brecorder.com/pakistan",
+   "original": "",
+   "severity": "critical",
+   "source": "Business Recorder",
+   "summaryAr": "أفاد رئيس الوزراء شهباز شريف بأن القوات الأمنية أمّنت أكثر من 950 شخصاً عقب الهجوم على مشروع ريكو ديك في منطقة تشاغي ببلوشستان. وقُتل خمسة أشخاص ولا يزال نحو عشرين رهينة محتجزين، وفق صحيفة بزنس ريكوردر. وذكرت صحيفة باكستان أوبزرفر أن ثلاثة إرهابيين قُتلوا أيضاً وأن أجانب كانوا بين من احتُجزوا رهائن. وأكدت شركة باريك وقوع هجوم على المشروع.",
+   "summaryEn": "Prime Minister Shehbaz Sharif said security forces secured over 950 people following the attack on the Reko Diq project in Chagai, Balochistan. Five people were killed and around two dozen hostages are still being held, according to Business Recorder. Pakistan Observer reported that three terrorists were also killed and that foreign nationals were among those taken hostage. Barrick confirmed an attack occurred at the project.",
+   "updatedAt": 1796480528453,
+   "verify": "confirmed"
+  },
+  {
    "id": "o5kavw6fcx9mpnopulav",
    "affectsDubai": true,
    "attachments": [],
@@ -4898,6 +4920,28 @@
    "updatedAt": 1795193345220
   },
   {
+   "id": "uyy2donnth2r7yg7zch8",
+   "affectsDubai": false,
+   "attachments": [],
+   "auto": "live",
+   "category": "conflict",
+   "country": "YE",
+   "createdAt": 1796480635220,
+   "date": "2026-12-05",
+   "dubaiNoteAr": "",
+   "dubaiNoteEn": "",
+   "headlineAr": "السعودية تعلن تدمير صاروخ باليستي أطلقه الحوثيون باتجاه منطقة الرياض",
+   "headlineEn": "Saudi Arabia says it destroyed Houthi ballistic missile launched toward Riyadh region",
+   "link": "https://wn.com/Yemen",
+   "original": "",
+   "severity": "high",
+   "source": "Straits Times (via WN.com)",
+   "summaryAr": "أفادت صحيفة ستريتس تايمز بتاريخ 5 ديسمبر 2026 من القاهرة بأن التحالف بقيادة السعودية أعلن تدمير صاروخ باليستي أطلقه الحوثيون في اليمن باتجاه منطقة الرياض. ولا تتضمن النتائج تفاصيل إضافية بشأن الأضرار أو الإصابات. ويأتي ذلك في ظل تصاعد القتال بين السعودية والحوثيين.",
+   "summaryEn": "The Straits Times, dated 5 December 2026, reported from Cairo that the Saudi-led coalition said it destroyed a ballistic missile launched by Yemen's Houthis toward the Riyadh region. The listing gives no further detail on damage or casualties. The report comes amid escalating Saudi-Houthi fighting.",
+   "updatedAt": 1796480635220,
+   "verify": "unconfirmed"
+  },
+  {
    "id": "v5ix72rslvtyw4umi37b",
    "affectsDubai": false,
    "attachments": [],
@@ -5218,6 +5262,28 @@
    "verify": "confirmed"
   },
   {
+   "id": "wn92057h6e6oz3furrv9",
+   "affectsDubai": false,
+   "attachments": [],
+   "auto": "live",
+   "category": "protest",
+   "country": "IN",
+   "createdAt": 1796480571632,
+   "date": "2026-12-05",
+   "dubaiNoteAr": "",
+   "dubaiNoteEn": "",
+   "headlineAr": "حزب بهارات راشتري سمبتي ينظم احتجاجات على مستوى الولاية بسبب هجوم مزعوم على مبنى تيلانغانا بهافان",
+   "headlineEn": "BRS stages statewide protests over alleged attack on Telangana Bhavan",
+   "link": "https://telanganatoday.com/brs-protests-over-telangana-bhavan-attack",
+   "original": "",
+   "severity": "medium",
+   "source": "Telangana Today",
+   "summaryAr": "واصل حزب بهارات راشتري سمبتي يوم السبت احتجاجاته على مستوى الولاية على خلفية الهجوم المزعوم على مبنى تيلانغانا بهافان ومنازل نواب الحزب، حيث نفذ إغلاقاً للطرق ومظاهرات. وألقت الشرطة القبض على عضو الجمعية التشريعية السابق أرورى راميش ومحتجين آخرين في هانامكوندا.",
+   "summaryEn": "The BRS continued statewide protests on Saturday over the alleged attack on Telangana Bhavan and the residences of party MPs, staging road blockades and demonstrations. Police arrested former MLA Aroori Ramesh and other protesters in Hanamkonda.",
+   "updatedAt": 1796480571632,
+   "verify": "unconfirmed"
+  },
+  {
    "id": "wpx5zny6ibqhek6c6j9r",
    "affectsDubai": false,
    "attachments": [],
@@ -5527,10 +5593,10 @@
   "BH": {
    "auto": "live",
    "level": "high",
-   "noteAr": "لم ترد في النتائج أي أحداث أمنية ذات صلة مؤرخة في 5 ديسمبر 2026، إذ إن أحدث المواد مؤرخة في 4 ديسمبر أو قبله. ويبقى مستوى التهديد مرتفعاً لأن تحذير السفارة الأمريكية الصادر في 2 ديسمبر لا يزال يشير إلى احتمال وقوع هجمات إيرانية وحوثية، عقب الضربات الإيرانية المتكررة على البحرين في نوفمبر واستمرار الهجمات الحوثية على المملكة العربية السعودية.",
-   "noteEn": "No new security-relevant events dated 2026-12-05 appear in the results; the latest items are dated 4 December or earlier. The level stays high because the 2 December US Embassy advisory still cites possible Iranian and Houthi attacks, following repeated Iranian strikes on Bahrain in November and continued Houthi attacks on Saudi Arabia.",
+   "noteAr": "لا تتضمن النتائج أي أحداث ذات صلة أمنية مؤرخة في 5 ديسمبر 2026، إذ تعود أحدث المواد إلى 4 ديسمبر أو إلى تواريخ أسبق. ويبقى المستوى مرتفعاً بسبب الهجمات الإيرانية المتكررة على البحرين في نوفمبر، والتحذيرات الأمريكية الصادرة في 2 و3 ديسمبر بشأن تهديدات إيرانية وحوثية محتملة، واستمرار الهجمات الحوثية على المملكة العربية السعودية.",
+   "noteEn": "No security-relevant events dated 2026-12-05 appear in the results; the latest items are dated 4 December or earlier. The level remains high because of repeated Iranian attacks on Bahrain in November, the US advisories of 2-3 December citing possible Iranian and Houthi threats, and continued Houthi attacks on Saudi Arabia.",
    "trend": "steady",
-   "updatedAt": 1796480317061
+   "updatedAt": 1796480542754
   },
   "CA": {
    "auto": "live",
@@ -5550,10 +5616,10 @@
     "type": "cg",
     "updatedAt": 1794821388181
    },
-   "noteAr": "لا توجد في نتائج البحث أحداث مؤهلة بتاريخ 2026-12-05، إذ إن أحدث المواد مؤرخة في 2026-12-04 أو قبل ذلك وتتعلق بدوريات جوية في بحر الصين الشرقي وتوتر العلاقات مع اليابان وجداول دبلوماسية اعتيادية. ولا تُظهر التقارير وجود تهديد مباشر للبعثات الدبلوماسية الأجنبية في الصين ولم يتم رصد أي صلة بمصالح دولة الإمارات.",
-   "noteEn": "No qualifying events dated 2026-12-05 appear in the search results; the most recent items are dated 2026-12-04 or earlier and concern East China Sea air patrols, tensions with Japan and routine diplomatic scheduling. The reporting shows no direct threat to foreign diplomatic missions in China and no identified link to UAE interests.",
+   "noteAr": "لا تتضمن نتائج البحث أي أحداث ذات صلة أمنية مؤرخة في 2026-12-05، إذ تعود أحدث التقارير إلى 2026-12-04 أو إلى تواريخ أسبق وتتناول دوريات جوية في بحر الصين الشرقي والتوتر مع اليابان وزيارات دبلوماسية مرتقبة. ولا تُظهر النتائج أي تهديد مباشر للبعثات الدبلوماسية الأجنبية في الصين ولا أي ارتباط محدد بمصالح دولة الإمارات.",
+   "noteEn": "No security-relevant events dated 2026-12-05 appear in the search results; the latest reporting is dated 2026-12-04 or earlier and covers East China Sea air patrols, tensions with Japan and upcoming diplomatic visits. The results show no direct threat to foreign diplomatic missions in China and no identified link to UAE interests.",
    "trend": "steady",
-   "updatedAt": 1796480338424
+   "updatedAt": 1796480561374
   },
   "EG": {
    "auto": "live",
@@ -5565,10 +5631,10 @@
     "type": "cg",
     "updatedAt": 1794821288594
    },
-   "noteAr": "لم تتضمن نتائج البحث أي حدث ذي صلة أمنية مؤرخ في 2026-12-05، ولم تُظهر أي تهديد مباشر للبعثات الدبلوماسية داخل الأراضي المصرية. ويعكس المستوى المتوسط التوتر الإقليمي الأوسع المرتبط بإيران والحوثيين، واستمرار الاحتكاك بين مصر وإثيوبيا، وكارثة صهريج الوقود الأخيرة في القاهرة، في مقابل استمرار الجهود الدبلوماسية المصرية لخفض التصعيد.",
-   "noteEn": "None of the search results report a security-relevant event dated 2026-12-05, and none show a direct threat to diplomatic missions on Egyptian territory. The medium level reflects the wider regional tension involving Iran and the Houthis, ongoing Egypt-Ethiopia friction and the recent Cairo tanker disaster, offset by Egypt's continued diplomatic de-escalation efforts.",
+   "noteAr": "لم ترد في نتائج البحث أي واقعة ذات صلة أمنية مؤرخة في 5 ديسمبر 2026، ولا ما يشير إلى تهديد مباشر للبعثات الدبلوماسية داخل الأراضي المصرية. ويعكس المستوى المتوسط التوتر الإقليمي المرتبط بإيران والحوثيين، والخلاف المصري الإثيوبي، والخلاف الدبلوماسي بين مصر وهولندا بشأن السفارة، وكارثة صهريج الوقود الأخيرة في القاهرة، في مقابل استمرار الجهود الدبلوماسية المصرية لخفض التصعيد.",
+   "noteEn": "None of the search results report a security-relevant event dated 2026-12-05, and none show a direct threat to diplomatic missions on Egyptian territory. The medium level reflects regional tension involving Iran and the Houthis, Egypt-Ethiopia friction, the Egypt-Netherlands embassy dispute and the recent Cairo tanker disaster, offset by Egypt's continued diplomatic de-escalation efforts.",
    "trend": "steady",
-   "updatedAt": 1796480341592
+   "updatedAt": 1796480562868
   },
   "ES": {
    "auto": "live",
@@ -5588,18 +5654,18 @@
     "type": "cg",
     "updatedAt": 1794821347400
    },
-   "noteAr": "لا تتضمن النتائج أي أحداث أمنية جديدة بتاريخ 2026-12-05، إذ إن أحدث المواد مؤرخة في 3 ديسمبر أو قبله وهي إما محفوظة مسبقاً أو خارج النطاق الزمني. ويبقى المستوى مرتفعاً نظراً لاستمرار القتال في تيغراي وأمهرة وعلى الحدود مع إريتريا، وما أُفيد عن حشود سودانية على الحدود، مع عدم الإبلاغ عن أي تهديد مباشر للبعثات الدبلوماسية.",
-   "noteEn": "No new security events dated 2026-12-05 appear in the results; the latest items are dated 3 December or earlier and are already saved or fall outside the date window. The situation stays high given continued fighting in Tigray, Amhara and along the Eritrean border, Sudan's reported border buildups, and no reported direct threat against diplomatic missions.",
+   "noteAr": "لا تتضمن النتائج أي أحداث أمنية مستقلة مؤرخة في 5 ديسمبر 2026، إذ إن أحدث التقارير مؤرخة في 4 ديسمبر أو قبله وهي إما محفوظة مسبقاً أو خارج النطاق الزمني. ويبقى مستوى التهديد مرتفعاً نظراً لاستمرار القتال في تيغراي وأمهرة وعلى الحدود مع إريتريا، والتحشيدات العسكرية المبلغ عنها على الحدود مع السودان، وقطع العلاقات الدبلوماسية بين إثيوبيا وإريتريا، مع عدم الإبلاغ عن أي تهديد مباشر للبعثات الدبلوماسية.",
+   "noteEn": "No distinct security events dated 2026-12-05 appear in the results; the latest reports are dated 4 December or earlier and are already saved or outside the date window. The level stays high because of continued fighting in Tigray, Amhara and along the Eritrean border, reported military buildups on the Sudan border, and the severed Ethiopia-Eritrea diplomatic ties, with no reported direct threat against diplomatic missions.",
    "trend": "steady",
-   "updatedAt": 1796480304871
+   "updatedAt": 1796480548753
   },
   "FR": {
    "auto": "live",
    "level": "medium",
-   "noteAr": "لا تتضمن نتائج البحث أي حدث أمني ذي صلة مؤرخ في 2026-12-05، ولذلك لم تُدرج أي بنود. وتتمثل المؤشرات الخلفية في استمرار الاحتجاجات النقابية والطلابية مع تراجع حدتها (48 ألف مشارك على المستوى الوطني في 1 ديسمبر وفق وزارة الداخلية، مقابل ذروة في 5 نوفمبر)، وما أُفيد عن تدخل وحملات تضليل وهجمات سيبرانية روسية وإيرانية قبل الانتخابات الرئاسية 2027، والتوتر الدبلوماسي مع روسيا، ولا يشير أي منها إلى تهديد مباشر للبعثات الدبلوماسية.",
+   "noteAr": "لا تتضمن نتائج البحث أي حدث أمني ذي صلة مؤرخ في 5 ديسمبر 2026، ولذلك لم تُدرج أي بنود. وتتمثل المؤشرات الخلفية في احتجاجات نقابية وطلابية متراجعة لكنها مستمرة (48 ألف متظاهر على مستوى البلاد في 1 ديسمبر بحسب وزارة الداخلية، مقارنة بذروة 5 نوفمبر)، وتقارير عن تضليل إعلامي وتدخل سيبراني روسي وإيراني قبيل الانتخابات الرئاسية 2027، وتوتر دبلوماسي مع روسيا، ولا يشير أي منها إلى تهديد مباشر للبعثات الدبلوماسية.",
    "noteEn": "None of the search results report a security-relevant event dated 2026-12-05, so no items are listed. Background indicators remain waning but ongoing union and student protests (48,000 nationwide on 1 December per the Interior Ministry, down from the 5 November peak), reported Russian and Iranian disinformation and cyber interference ahead of the 2027 presidential election, and diplomatic friction with Russia, none of which indicates a direct threat against diplomatic missions.",
    "trend": "steady",
-   "updatedAt": 1796480345755
+   "updatedAt": 1796480567093
   },
   "IL": {
    "auto": "live",
@@ -5611,18 +5677,18 @@
     "type": "cg",
     "updatedAt": 1794821327271
    },
-   "noteAr": "يبقى المستوى مرتفعاً بسبب تصاعد المواجهات بين الولايات المتحدة وإيران قرب مضيق هرمز، واستمرار العمليات في غزة ولبنان والمنطقة العازلة مع سوريا، والتوتر السياسي قبيل انتهاء مهلة تكليف آيزنكوت في 6 ديسمبر. ولا يوجد في النتائج تهديد مباشر للبعثات الدبلوماسية في دبي أو دولة الإمارات، وقد أُفيد في 3 ديسمبر باستئناف رحلات فلاي دبي إلى إسرائيل.",
-   "noteEn": "The level remains high because of intensifying US-Iran fighting around Hormuz, ongoing operations in Gaza, Lebanon and the Syrian buffer zone, and political tension ahead of Eisenkot's 6 December mandate deadline. No direct threat to diplomatic missions in Dubai or the UAE appears in the results, and Flydubai's resumption of flights to Israel was reported on 3 December.",
+   "noteAr": "يظل مستوى التهديد مرتفعاً بسبب تصاعد القتال بين الولايات المتحدة وإيران حول مضيق هرمز، واستمرار العمليات الإسرائيلية في غزة ولبنان والمنطقة العازلة السورية (بما في ذلك محاولة تسلل ستة مسلحين في 4 ديسمبر)، والتوتر السياسي قبيل انتهاء مهلة التكليف الممنوحة لإيزنكوت في 6 ديسمبر. ولا تظهر في النتائج أي تهديد مباشر للبعثات الدبلوماسية في دبي أو دولة الإمارات، وقد استأنفت طيران فلاي دبي رحلاتها إلى إسرائيل في 3 ديسمبر.",
+   "noteEn": "The level remains high because of intensifying US-Iran fighting around Hormuz, continuing Israeli operations in Gaza, Lebanon and the Syrian buffer zone (including a 4 December infiltration attempt by six gunmen), and political tension ahead of Eisenkot's 6 December mandate deadline. No direct threat to diplomatic missions in Dubai or the UAE appears in the results, and Flydubai resumed flights to Israel on 3 December.",
    "trend": "steady",
-   "updatedAt": 1796480319048
+   "updatedAt": 1796480557072
   },
   "IN": {
    "auto": "live",
    "level": "medium",
-   "noteAr": "تبقي تهديدات القنابل ضد البرلمان وجمعية دلهي وبلدية دلهي، والتوتر السياسي بشأن مشروع قانون إعادة ترسيم الدوائر، واستمرار الهجمات على السفن ذات الطواقم الهندية في مضيق هرمز، مستوى التهديد متوسطا. ولا تشير النتائج إلى وجود تهديد مباشر للبعثات الدبلوماسية.",
-   "noteEn": "Bomb threats against Parliament, the Delhi Assembly and the MCD, political tension over the Delimitation Bill, and continued attacks on ships with Indian crew in the Strait of Hormuz keep the level at medium. The results show no direct threat to diplomatic missions.",
+   "noteAr": "تبقي التوترات السياسية الداخلية بشأن مشروع قانون إعادة ترسيم الدوائر الانتخابية، والتهديدات بوجود قنابل في البرلمان وجمعية دلهي والبلدية، واستمرار الهجمات على السفن التي تضم أطقماً هندية في مضيق هرمز، مستوى التهديد متوسطاً. ولا تُظهر نتائج يوم 2026-12-05 سوى احتجاجات سياسية محلية في تيلانغانا دون أي تهديد مباشر للبعثات الدبلوماسية.",
+   "noteEn": "Domestic political tension over the Delimitation Bill, recent bomb threats against Parliament, the Delhi Assembly and the MCD, and continued attacks on ships with Indian crew in the Strait of Hormuz sustain a medium level. The results for 2026-12-05 show only localized political protests in Telangana and no direct threat to diplomatic missions.",
    "trend": "steady",
-   "updatedAt": 1796437786211
+   "updatedAt": 1796480572140
   },
   "IQ": {
    "auto": "live",
@@ -5642,10 +5708,18 @@
     "type": "cg",
     "updatedAt": 1794821332436
    },
-   "noteAr": "تتواصل الأعمال العدائية النشطة بين الولايات المتحدة وإيران حول مضيق هرمز، ومنها إسقاط إيراني محتمل لمقاتلة أمريكية من طراز إف-16 ومحاولات مستمرة لزرع الألغام واستهداف الناقلات. وتبقى التهديدات الإيرانية السابقة ضد منشآت النفط الخليجية والشبكات في دبي قائمة، ولا يوجد وقف لإطلاق النار رغم تجدد عروض الوساطة.",
-   "noteEn": "Active US-Iran hostilities continue around Hormuz, including a likely Iranian shootdown of a US F-16, ongoing mine-laying attempts and tanker strikes. Earlier Iranian threats against Gulf oil facilities and Dubai networks remain in force, and no ceasefire is in place despite renewed mediation offers.",
+   "noteAr": "تتواصل العمليات العدائية النشطة بين الولايات المتحدة وإيران في محيط مضيق هرمز، وتشمل إسقاطًا مرجحًا لطائرة أمريكية من طراز إف-16 ومحاولات زرع ألغام وضربات على ناقلات، دون وجود وقف لإطلاق النار. وتبقى التهديدات الإيرانية السابقة ضد منشآت النفط الخليجية وشبكات دبي قائمة، ولم تغيّر الوساطة الباكستانية المتجددة وتصريح عراقجي بالاستعداد للحرب أو للدبلوماسية هذا الوضع.",
+   "noteEn": "Active US-Iran hostilities continue around Hormuz, with a likely Iranian shootdown of a US F-16, mine-laying attempts and tanker strikes, and no ceasefire in place. Earlier Iranian threats against Gulf oil facilities and Dubai networks remain in force, while renewed Pakistani mediation and Araghchi's statement of readiness for either war or diplomacy have not changed the situation.",
    "trend": "steady",
-   "updatedAt": 1796480297320
+   "updatedAt": 1796480514807
+  },
+  "JO": {
+   "auto": "live",
+   "level": "medium",
+   "noteAr": "لا تتضمن نتائج البحث أي حدث أمني مؤرخ في 2026-12-05، ولذلك لا توجد بنود مؤهلة للإدراج. ويستند التقييم إلى استمرار التهديد الإقليمي الناجم عن الأعمال العدائية المرتبطة بإيران (تنبيه OSAC بتاريخ 2026-11-24 والهجمات الإيرانية على الأردن ودول الخليج)، والهجوم على الكنيسة في الكرك في أكتوبر والضربات الأردنية الانتقامية في سوريا، ورفع الأجهزة الأمنية الأردنية جاهزيتها قبل موسم الأعياد. وتسهم تسوية التعويضات بين الأردن وسوريا (1-2 ديسمبر 2026) في خفض التوتر الثنائي.",
+   "noteEn": "None of the search results report a security event dated 2026-12-05, so no items qualify. The level reflects the lingering regional threat from Iran-linked hostilities (OSAC alert of 2026-11-24, Iranian attacks on Jordan and Gulf states), the October church attack in Karak and Jordan's retaliatory strikes in Syria, and heightened Jordanian police readiness ahead of the holiday season. The Jordan-Syria compensation settlement of 2026-12-01/02 eases bilateral tension.",
+   "trend": "steady",
+   "updatedAt": 1796480670098
   },
   "LB": {
    "auto": "live",
@@ -5657,10 +5731,10 @@
     "type": "cg",
     "updatedAt": 1794821318755
    },
-   "noteAr": "لا تتضمن النتائج أي أحداث جديدة مؤرخة في 2026-12-05. وتتعلق أحدث التقارير الصادرة بتاريخ 2026-12-04 وفي الساعات الأولى من 2026-12-05 بالاحتجاجات التي يقودها حزب الله منذ 1 ديسمبر، ومنها قطع الطرق قرب مطار بيروت واستهداف الجنود بالقنابل اليدوية والألعاب النارية واستمرار القصف الإسرائيلي في الجنوب. وهذه التطورات مسجلة مسبقاً ولم تُشر النتائج إلى تهديد مباشر للبعثات الدبلوماسية، لذا يبقى مستوى الخطر مرتفعاً مع اتجاه مستقر إلى حين ورود مستجدات مؤكدة.",
-   "noteEn": "The results contain no new events dated 2026-12-05. The latest reports from 2026-12-04 and the early hours of 2026-12-05 cover the Hezbollah-led protests that began Dec. 1: road blockades near Beirut airport, grenade and firework attacks on soldiers, and continued Israeli shelling in the south. These developments are already saved, and the results report no direct threat to diplomatic missions, so the risk stays high but the trend is steady pending confirmed new developments.",
+   "noteAr": "لا تتضمن النتائج أحداثاً جديدة مؤكدة مؤرخة في 2026-12-05؛ إذ تتناول أحدث التقارير (4 ديسمبر 2026 وساعات الفجر الأولى من 5 ديسمبر) الاحتجاجات التي يقودها حزب الله، وقطع الطرق قرب مطار بيروت، والهجمات بالقنابل اليدوية والألعاب النارية على الجنود، واستمرار القصف الإسرائيلي في الجنوب، وجميعها مسجلة سابقاً. ولا تشير النتائج إلى تهديد مباشر للبعثات الدبلوماسية، لذا يبقى مستوى الخطر مرتفعاً مع اتجاه مستقر إلى حين ظهور تطورات جديدة مؤكدة.",
+   "noteEn": "The results contain no confirmed new events dated 2026-12-05; the latest reports (2026-12-04 and the early hours of 2026-12-05) cover the Hezbollah-led protests, road blockades near Beirut airport, grenade and firework attacks on soldiers, and continued Israeli shelling in the south, all already saved. The results report no direct threat to diplomatic missions, so the risk stays high with a steady trend pending confirmed new developments.",
    "trend": "steady",
-   "updatedAt": 1796480310715
+   "updatedAt": 1796480556386
   },
   "LY": {
    "auto": "live",
@@ -5673,10 +5747,10 @@
   "PK": {
    "auto": "live",
    "level": "high",
-   "noteAr": "يشير هجوم احتجاز الرهائن الكبير على مشروع ريكو ديك في بلوشستان، الذي طال أجانب وما زال مستمراً مع بقاء نحو عشرين رهينة، إلى تصعيد خطير ضد المصالح المرتبطة بالأجانب، إضافة إلى العنف المسلح المرتفع في خيبر بختونخوا وبلوشستان. ولم يُبلَّغ عن تهديد مباشر للبعثات الدبلوماسية، بينما يضيف نشر القوات الباكستانية في السعودية بعداً إقليمياً.",
-   "noteEn": "A major hostage-taking attack on the Reko Diq project in Balochistan, involving foreign nationals and ongoing with about two dozen hostages still held, signals a serious escalation against foreign-linked interests, on top of elevated militant violence in Khyber Pakhtunkhwa and Balochistan. No direct threat to diplomatic missions was reported, and Pakistan's troop deployment to Saudi Arabia adds a regional dimension.",
+   "noteAr": "يمثل احتجاز الرهائن المستمر في مشروع ريكو ديك ببلوشستان، بمشاركة أجانب، تصعيداً خطيراً ضد المصالح المرتبطة بالأجانب، فيما يظل العنف المسلح مرتفعاً في خيبر بختونخوا وبلوشستان، إذ رصد معهد PICSS ما مجموعه 1522 هجوماً من يناير إلى نوفمبر 2026. ولم يُبلَّغ عن تهديد مباشر للبعثات الدبلوماسية، إلا أن نشر القوات في السعودية والهجمات الحوثية يضيفان بعداً إقليمياً.",
+   "noteEn": "The ongoing Reko Diq hostage situation in Balochistan, which involves foreign nationals, is a serious escalation against foreign-linked interests, and militant violence remains elevated in Khyber Pakhtunkhwa and Balochistan, with PICSS counting 1,522 attacks from January to November 2026. No direct threat to diplomatic missions was reported, but the Saudi troop deployment and the Houthi attacks add a regional dimension.",
    "trend": "up",
-   "updatedAt": 1796480326533
+   "updatedAt": 1796480528839
   },
   "QA": {
    "auto": "live",
@@ -5711,10 +5785,10 @@
   "SA": {
    "auto": "live",
    "level": "high",
-   "noteAr": "تتواصل الهجمات الصاروخية وبالطائرات المسيّرة التي تشنها جماعة الحوثي على المملكة العربية السعودية بشكل شبه يومي، وفي 3 ديسمبر أصابت شظايا صاروخ جوال تم اعتراضه برج التعاونية في حي العليا بالرياض وأسفرت عن إصابة أربعة أشخاص، وهي أول ضربة تصل إلى وسط المدينة. ولا تتضمن نتائج البحث أي أحداث جديدة بتاريخ 5 ديسمبر 2026، ولم يُبلَّغ عن تهديد مباشر للبعثات الدبلوماسية، إلا أن التصعيد نحو المركز الدبلوماسي والتجاري في الرياض يُبقي مستوى المخاطر على البعثات والعاملين فيها مرتفعاً.",
-   "noteEn": "Houthi missile and drone attacks on Saudi Arabia continue almost daily, and on 3 December debris from an intercepted cruise missile struck Tawuniya Tower in Riyadh's Olaya district, injuring four, the first strike to reach the city centre. The search results contain no new events dated 5 December 2026, and no direct threat to diplomatic missions is reported, but the escalation toward Riyadh's diplomatic and commercial centre keeps the risk to missions and personnel elevated.",
+   "noteAr": "تتواصل الهجمات الصاروخية وهجمات الطائرات المسيّرة الحوثية على المملكة العربية السعودية بوتيرة شبه يومية. وفي 3 ديسمبر أصابت شظايا صاروخ جوال تم اعتراضه برج التعاونية في حي العليا بالرياض وتسببت في إصابة أربعة أشخاص، وهي أول ضربة تصل إلى وسط المدينة. ولا تتضمن نتائج البحث أي أحداث جديدة بتاريخ 5 ديسمبر 2026 ولا تشير إلى تهديد مباشر للبعثات الدبلوماسية، إلا أن التصعيد باتجاه المركز الدبلوماسي والتجاري للرياض يُبقي المخاطر على البعثات والعاملين فيها مرتفعة.",
+   "noteEn": "Houthi missile and drone attacks on Saudi Arabia continue almost daily. On 3 December debris from an intercepted cruise missile hit Tawuniya Tower in Riyadh's Olaya district and injured four, the first strike to reach the city centre. The search results contain no new events dated 5 December 2026 and report no direct threat to diplomatic missions, but the escalation toward Riyadh's diplomatic and commercial centre keeps the risk to missions and personnel elevated.",
    "trend": "up",
-   "updatedAt": 1796480311489
+   "updatedAt": 1796480535996
   },
   "SD": {
    "auto": "live",
@@ -5726,18 +5800,26 @@
     "type": "cg",
     "updatedAt": 1794821305733
    },
-   "noteAr": "تتصاعد حدة الحرب بين الجيش وقوات الدعم السريع في النيل الأزرق وعلى الحدود الإثيوبية مع استمرار ضربات المسيّرات ضد المدنيين وتنامي الاحتجاجات المعيشية في بورتسودان. وانسحاب الإمارات من المجموعة الرباعية، في ظل اتهامات قديمة بدعم الدعم السريع، يزيد مخاطر السمعة والاحتجاج على المصالح الإماراتية، دون ظهور تهديد مباشر للبعثات الدبلوماسية في النتائج.",
-   "noteEn": "The SAF-RSF war is intensifying in Blue Nile and along the Ethiopian border, with continued drone strikes on civilians and growing cost-of-living unrest in Port Sudan. The UAE's withdrawal from the Quad, amid longstanding accusations of RSF support, raises reputational and protest risk for UAE interests, though the results show no direct threat to diplomatic missions.",
-   "trend": "up",
-   "updatedAt": 1796437715973
+   "noteAr": "لا توجد في نتائج البحث أي أحداث مؤرخة في 2026-12-05، ولذلك لم يُرصد أي حدث جديد مستوفٍ للشروط؛ فأحدث الوقائع (انسحاب الإمارات من المجموعة الرباعية، واحتجاجات الوقود في بورتسودان، والضربات بالطائرات المسيّرة في النيل الأزرق) إما محفوظة مسبقاً أو خارج النطاق الزمني. ويُبقي استمرار الحرب بين الجيش السوداني وقوات الدعم السريع، والضربات بالطائرات المسيّرة على المدنيين، والاضطرابات المرتبطة بتكاليف المعيشة، ومخاطر السمعة والاحتجاج على المصالح الإماراتية عقب الانسحاب من المجموعة الرباعية، مستوى التهديد مرتفعاً، مع عدم وجود تهديد مباشر للبعثات الدبلوماسية في النتائج.",
+   "noteEn": "None of the search results are dated 2026-12-05, so no new qualifying events were identified; the latest items (UAE's Quad exit, Port Sudan fuel protests, Blue Nile drone strikes) are already saved or fall outside the date window. The SAF-RSF war, drone strikes on civilians, cost-of-living unrest and reputational and protest risk for UAE interests following the Quad withdrawal keep the level high, with no direct threat to diplomatic missions shown in the results.",
+   "trend": "steady",
+   "updatedAt": 1796480537636
   },
   "SO": {
    "auto": "live",
    "level": "critical",
-   "noteAr": "يبقى مستوى التهديد حرجاً بسبب أمر الصومال في 19 نوفمبر بمغادرة السفير الإماراتي واتهاماته للإمارات بالتدخل والتقارير عن ضربات جوية سرية بطائرات مسيّرة منسوبة إلى الإمارات، ولا مؤشرات على التهدئة بحسب تقارير 3 ديسمبر. كما يستمر الخطر بفعل النزاع الانتخابي والدستوري غير المحسوم (جلسة مشتركة للبرلمان دُعي إليها في 5 ديسمبر بشأن تعديلات قوانين الانتخابات يعدّها نواب المعارضة غير قانونية)، وانتهاء ولاية بعثة الاتحاد الأفريقي (أوسوم) في 31 ديسمبر، واستمرار تهديد حركة الشباب، وتصاعد القرصنة.",
-   "noteEn": "The level stays critical because of Somalia's 19 November order for the UAE ambassador to leave, its accusations of UAE interference and the reported covert UAE drone strikes, with no sign of de-escalation in the 3 December reporting. The unresolved electoral and constitutional dispute (a joint parliament session on election-law changes called for 5 December that opposition MPs call illegal), the AUSSOM mandate expiring on 31 December, the persistent al-Shabaab threat and surging piracy also sustain the risk.",
+   "noteAr": "يبقى مستوى التهديد حرجاً بسبب أمر الصومال في 19 نوفمبر بمغادرة السفير الإماراتي واتهاماتها للإمارات بالتدخل، دون مؤشرات على التهدئة بحسب أحدث التقارير بتاريخ 3 ديسمبر. كما يسهم في استمرار المخاطر الجدل حول الجلسة المشتركة للبرلمان بشأن تعديلات قانون الانتخابات المقررة في 5 ديسمبر، وانتهاء ولاية بعثة الاتحاد الأفريقي (أوسوم) في 31 ديسمبر، واستمرار تهديد حركة الشباب، وتصاعد القرصنة، علماً بأن نتائج البحث لا تتضمن أحداثاً أمنية جديدة مؤرخة في 5 ديسمبر 2026.",
+   "noteEn": "The level stays critical because of Somalia's 19 November order for the UAE ambassador to leave and its accusations of UAE interference, with no sign of de-escalation in the latest 3 December reporting. The disputed joint parliament session on election-law changes called for 5 December, the AUSSOM mandate expiring on 31 December, the persistent al-Shabaab threat and surging piracy also sustain the risk, although the search results contain no new security events dated 5 December 2026.",
    "trend": "steady",
-   "updatedAt": 1796480303847
+   "updatedAt": 1796480519611
+  },
+  "SY": {
+   "auto": "live",
+   "level": "medium",
+   "noteAr": "لا تتضمن النتائج أي أحداث ذات صلة أمنية مؤرخة في 2026-12-05، إذ إن المواد الوحيدة المؤرخة في ذلك اليوم هي أخبار صحية اعتيادية من وكالة سانا. وتبقى الخلفية الأمنية مرتفعة نسبياً بسبب استمرار التوغلات والانتهاكات الإسرائيلية في جنوب سوريا (345 انتهاكاً موثقاً في نوفمبر بعد رقم قياسي بلغ 395 في أكتوبر) وتعثر المحادثات السورية الإسرائيلية وتداعيات الضربات الأردنية في 26 أكتوبر التي جرت تسويتها بدفع تعويضات.",
+   "noteEn": "No security-relevant events dated 2026-12-05 appear in the results; the only items dated that day are routine SANA health stories. The background remains elevated by continued Israeli incursions and violations in southern Syria (345 documented in November after a record 395 in October), the stalled Israel-Syria talks, and the aftermath of Jordan's October 26 strikes, now settled by compensation.",
+   "trend": "steady",
+   "updatedAt": 1796480656422
   },
   "TR": {
    "auto": "live",
@@ -5757,10 +5839,10 @@
     "type": "cg",
     "updatedAt": 1794821360032
    },
-   "noteAr": "تواصل روسيا هجماتها الواسعة بالصواريخ والطائرات المسيّرة على كييف والبنية التحتية للطاقة، إذ جاء هجوم 5 ديسمبر بعد ضربات ألحقت أضراراً بمقر إقامة السفير البريطاني وبالسفارة الألمانية، كما وصلت الضربات إلى مناطق غربية مثل موكاتشيفو. ولم يُسجَّل في 5 ديسمبر ضرر جديد بالمقار الدبلوماسية، إلا أن نمط الهجمات في حي السفارات في كييف وتعثر جهود السلام يُبقيان الخطر على البعثات عند أعلى مستوى.",
-   "noteEn": "Russia continues large-scale missile and drone attacks on Kyiv and energy infrastructure, with the 5 December barrage following strikes that damaged the British ambassador's residence and the German embassy, and strikes now reaching western areas such as Mukachevo. No new damage to diplomatic premises is reported for 5 December, but the pattern of attacks in Kyiv's embassy district and deadlocked peace efforts keep the risk to missions at the highest level.",
+   "noteAr": "تواصل روسيا شن هجمات واسعة بالصواريخ والطائرات المسيّرة على كييف والبنية التحتية للطاقة، وباتت الضربات تصل إلى مناطق غربية مثل موكاتشيفو، عقب إصابة مقر إقامة السفير البريطاني والسفارة الألمانية. ولم يُبلَّغ عن أضرار جديدة في المقار الدبلوماسية في 5 ديسمبر، إلا أن نمط الضربات في حي السفارات في كييف وتعثر جهود السلام يبقيان مستوى الخطر على البعثات في أعلى درجاته.",
+   "noteEn": "Russia continues large-scale missile and drone barrages on Kyiv and energy infrastructure, and strikes now reach western areas such as Mukachevo, following recent hits on the British ambassador's residence and the German embassy. No new damage to diplomatic premises is reported for 5 December, but the pattern of strikes in Kyiv's embassy district and deadlocked peace efforts keep the risk to missions at the highest level.",
    "trend": "steady",
-   "updatedAt": 1796480298950
+   "updatedAt": 1796480530055
   },
   "US": {
    "auto": "live",
@@ -5772,10 +5854,18 @@
     "type": "cg",
     "updatedAt": 1794821221917
    },
-   "noteAr": "يزيد الإسقاط المحتمل لمقاتلة أمريكية من طراز F-16 على يد إيران قرب هرمز، وانفجارات الألغام الجديدة في الناقلات، وتحذير ترامب من ضربات جديدة مقابل تهديدات الحرس الثوري برد أقوى، من مخاطر التصعيد. ويستمر النشاط السيبراني المرتبط بإيران ضد أهداف أمريكية، ويبقى المستوى مرتفعاً مع اتجاه تصاعدي.",
-   "noteEn": "The suspected Iranian shootdown of a US F-16 near Hormuz, new tanker mine explosions and Trump's warning of renewed strikes against IRGC threats of a stronger response raise the risk of escalation. Iranian-linked cyber activity against US targets continues, and the level remains high with an upward trend.",
+   "noteAr": "إن الاشتباه في إسقاط إيراني لطائرة أمريكية من طراز إف-16 قرب هرمز، وانفجارات الألغام الجديدة في الناقلات، وتحذير ترامب من ضربات جديدة، وتعهد الحرس الثوري برد أقوى، ترفع مخاطر التصعيد. ولا يزال النشاط السيبراني المرتبط بإيران ضد أهداف أمريكية مستمرا، وتشير التنبيهات الأمريكية لدول الخليج إلى استهداف إيراني لمسؤولين ومنشآت أمريكية.",
+   "noteEn": "A suspected Iranian shootdown of a US F-16 near Hormuz, new tanker mine explosions, Trump's warning of renewed strikes and the IRGC's pledge of a stronger response raise the risk of escalation. Iranian-linked cyber activity against US targets continues, and US alerts for Gulf states cite Iranian targeting of US officials and facilities.",
    "trend": "up",
-   "updatedAt": 1796480336216
+   "updatedAt": 1796480550724
+  },
+  "YE": {
+   "auto": "live",
+   "level": "high",
+   "noteAr": "تجددت الحرب بين السعودية والحوثيين منذ يوليو، مع هجمات صاروخية وبطائرات مسيّرة على الرياض ومناطق أخرى في السعودية، وقتال عنيف في مأرب وتعز، وتحذير المبعوث الأممي من «دوامة هبوط خطيرة». ويزيد من المخاطر النزوح الواسع وارتفاع مستويات الجوع القياسية واحتجاز الحوثيين 70 موظفاً أممياً، كما شمل حادث قرصنة صومالي قبالة اليمن سفينة مقرها الإمارات، ولم يُسجَّل تهديد مباشر للبعثات الدبلوماسية.",
+   "noteEn": "The Saudi-Houthi war has reignited since July, with Houthi missile and drone attacks on Riyadh and across Saudi Arabia, heavy fighting in Marib and Taiz, and a UN envoy warning of a 'dangerous downward spiral'. Mass displacement, record hunger, and the Houthi detention of 70 UN personnel add to the risk, and a Somali piracy incident off Yemen involved a UAE-based ship, though no direct threat to diplomatic missions is reported.",
+   "trend": "up",
+   "updatedAt": 1796480635628
   }
  },
  "briefs": {
@@ -6291,17 +6381,17 @@
    "start": "2026-11-23"
   },
   "2026-11-30": {
-   "count": 68,
-   "countries": 15,
-   "critical": 5,
+   "count": 71,
+   "countries": 16,
+   "critical": 6,
    "dubai": 5,
    "end": "2026-12-06",
-   "high": 27,
+   "high": 28,
    "low": 12,
-   "medium": 24,
+   "medium": 25,
    "parts": 1,
-   "savedAt": 1796480339794,
-   "sig": "6zp4nd",
+   "savedAt": 1796480639423,
+   "sig": "xqmsjw",
    "start": "2026-11-30"
   }
  },
@@ -9796,6 +9886,60 @@
      "attachments": [],
      "auto": "live",
      "category": "conflict",
+     "country": "YE",
+     "createdAt": 1796480635220,
+     "date": "2026-12-05",
+     "headlineAr": "السعودية تعلن تدمير صاروخ باليستي أطلقه الحوثيون باتجاه منطقة الرياض",
+     "headlineEn": "Saudi Arabia says it destroyed Houthi ballistic missile launched toward Riyadh region",
+     "id": "uyy2donnth2r7yg7zch8",
+     "link": "https://wn.com/Yemen",
+     "severity": "high",
+     "source": "Straits Times (via WN.com)",
+     "summaryAr": "أفادت صحيفة ستريتس تايمز بتاريخ 5 ديسمبر 2026 من القاهرة بأن التحالف بقيادة السعودية أعلن تدمير صاروخ باليستي أطلقه الحوثيون في اليمن باتجاه منطقة الرياض. ولا تتضمن النتائج تفاصيل إضافية بشأن الأضرار أو الإصابات. ويأتي ذلك في ظل تصاعد القتال بين السعودية والحوثيين.",
+     "summaryEn": "The Straits Times, dated 5 December 2026, reported from Cairo that the Saudi-led coalition said it destroyed a ballistic missile launched by Yemen's Houthis toward the Riyadh region. The listing gives no further detail on damage or casualties. The report comes amid escalating Saudi-Houthi fighting.",
+     "updatedAt": 1796480635220
+    },
+    {
+     "affectsDubai": false,
+     "attachments": [],
+     "auto": "live",
+     "category": "protest",
+     "country": "IN",
+     "createdAt": 1796480571632,
+     "date": "2026-12-05",
+     "headlineAr": "حزب بهارات راشتري سمبتي ينظم احتجاجات على مستوى الولاية بسبب هجوم مزعوم على مبنى تيلانغانا بهافان",
+     "headlineEn": "BRS stages statewide protests over alleged attack on Telangana Bhavan",
+     "id": "wn92057h6e6oz3furrv9",
+     "link": "https://telanganatoday.com/brs-protests-over-telangana-bhavan-attack",
+     "severity": "medium",
+     "source": "Telangana Today",
+     "summaryAr": "واصل حزب بهارات راشتري سمبتي يوم السبت احتجاجاته على مستوى الولاية على خلفية الهجوم المزعوم على مبنى تيلانغانا بهافان ومنازل نواب الحزب، حيث نفذ إغلاقاً للطرق ومظاهرات. وألقت الشرطة القبض على عضو الجمعية التشريعية السابق أرورى راميش ومحتجين آخرين في هانامكوندا.",
+     "summaryEn": "The BRS continued statewide protests on Saturday over the alleged attack on Telangana Bhavan and the residences of party MPs, staging road blockades and demonstrations. Police arrested former MLA Aroori Ramesh and other protesters in Hanamkonda.",
+     "updatedAt": 1796480571632
+    },
+    {
+     "affectsDubai": false,
+     "attachments": [],
+     "auto": "live",
+     "category": "terror",
+     "country": "PK",
+     "createdAt": 1796480528453,
+     "date": "2026-12-05",
+     "headlineAr": "القوات الأمنية تؤمّن أكثر من 950 شخصاً بعد هجوم ريكو ديك ولا يزال نحو عشرين رهينة محتجزين",
+     "headlineEn": "Security forces secure over 950 people after Reko Diq attack; about two dozen hostages still held",
+     "id": "o3koyo7xaph4neju7x2n",
+     "link": "https://www.brecorder.com/pakistan",
+     "severity": "critical",
+     "source": "Business Recorder",
+     "summaryAr": "أفاد رئيس الوزراء شهباز شريف بأن القوات الأمنية أمّنت أكثر من 950 شخصاً عقب الهجوم على مشروع ريكو ديك في منطقة تشاغي ببلوشستان. وقُتل خمسة أشخاص ولا يزال نحو عشرين رهينة محتجزين، وفق صحيفة بزنس ريكوردر. وذكرت صحيفة باكستان أوبزرفر أن ثلاثة إرهابيين قُتلوا أيضاً وأن أجانب كانوا بين من احتُجزوا رهائن. وأكدت شركة باريك وقوع هجوم على المشروع.",
+     "summaryEn": "Prime Minister Shehbaz Sharif said security forces secured over 950 people following the attack on the Reko Diq project in Chagai, Balochistan. Five people were killed and around two dozen hostages are still being held, according to Business Recorder. Pakistan Observer reported that three terrorists were also killed and that foreign nationals were among those taken hostage. Barrick confirmed an attack occurred at the project.",
+     "updatedAt": 1796480528453
+    },
+    {
+     "affectsDubai": false,
+     "attachments": [],
+     "auto": "live",
+     "category": "conflict",
      "country": "US",
      "createdAt": 1796480335799,
      "date": "2026-12-05",
@@ -11027,20 +11171,20 @@
     }
    ],
    "part": 0,
-   "savedAt": 1796480339303,
+   "savedAt": 1796480638654,
    "week": "2026-11-30"
   }
  },
  "meta": {
   "update": {
-   "at": 1796480346246,
-   "auto": true,
+   "at": 1796480572705,
+   "auto": false,
    "by": "u_ME2urfKpw5utxQ731awcQw",
    "countries": 15,
    "days": 1,
-   "failed": 1,
-   "total": 6,
-   "touched": 14
+   "failed": 0,
+   "total": 2,
+   "touched": 15
   }
  },
  "reviews": {}
