@@ -1,5 +1,5 @@
 {
- "exportedAt": 1796440867426,
+ "exportedAt": 1796480459900,
  "source": "ACIS Security Analysis (Claude artifact)",
  "news": [
   {
@@ -708,6 +708,28 @@
    "summaryAr": "أفادت صحيفة لوريان توداي بوقوع قصف وتفجيرات في أقضية النبطية ومرجعيون وبنت جبيل وصور، وبغارة إسرائيلية على بلدة حولا، ورصدت نشاطاً للطائرات المسيّرة فوق صيدا. ونقلت عن الصحافة الإسرائيلية تقارير عن استعدادات عسكرية لحرب إقليمية محتملة تشمل حزب الله وإيران.",
    "summaryEn": "L'Orient Today reported bombardments and detonations in the Nabatieh, Marjayoun, Bint Jbeil and Sour districts, and an Israeli airstrike on Houla. Drone activity was reported over Saida. The outlet cited Israeli press reports of military preparations for a potential regional war involving Hezbollah and Iran.",
    "updatedAt": 1795190395749
+  },
+  {
+   "id": "3b4iqolesiprmaktf853",
+   "affectsDubai": false,
+   "attachments": [],
+   "auto": "live",
+   "category": "terror",
+   "country": "PK",
+   "createdAt": 1796480326173,
+   "date": "2026-12-05",
+   "dubaiNoteAr": "",
+   "dubaiNoteEn": "",
+   "headlineAr": "هجوم على مشروع ريكو ديك في تشاغي: مقتل خمسة واحتجاز رهائن وفق رئيس الوزراء",
+   "headlineEn": "Reko Diq project attack in Chagai: five killed, hostages held, PM says",
+   "link": "https://pakobserver.net/top-news/",
+   "original": "",
+   "severity": "critical",
+   "source": "Pakistan Observer; Business Recorder; Liveuamap",
+   "summaryAr": "أسفر هجوم على معسكر مشروع ريكو ديك في تشاغي ببلوشستان عن مقتل خمسة أشخاص ومقتل ثلاثة إرهابيين، وفق صحيفة باكستان أوبزرفر. وذُكر أن أجانب كانوا بين عدد من الأشخاص الذين احتُجزوا رهائن. وقال رئيس الوزراء شهباز إن قوات الأمن أمّنت أكثر من 950 شخصاً وإن نحو عشرين رهينة ما زالوا محتجزين (بيزنس ريكوردر). وأكدت شركة باريك وقوع هجوم على مشروع ريكو ديك وأنها تعمل مع السلطات المحلية.",
+   "summaryEn": "An attack on the Reko Diq project camp in Chagai, Balochistan, killed five people and three terrorists were killed, according to Pakistan Observer. Foreign nationals were reported among several people taken hostage. Prime Minister Shehbaz said security forces had secured over 950 people, with around two dozen hostages still held (Business Recorder). Barrick confirmed an attack occurred at the Reko Diq project and said it was working with local authorities.",
+   "updatedAt": 1796480326173,
+   "verify": "confirmed"
   },
   {
    "id": "3dgqnxwqp1z62cnw6l7k",
@@ -1866,6 +1888,28 @@
    "updatedAt": 1795190360935
   },
   {
+   "id": "a78imyth4ps405buveeq",
+   "affectsDubai": false,
+   "attachments": [],
+   "auto": "live",
+   "category": "conflict",
+   "country": "US",
+   "createdAt": 1796480335799,
+   "date": "2026-12-05",
+   "dubaiNoteAr": "",
+   "dubaiNoteEn": "",
+   "headlineAr": "تحطم مقاتلة أمريكية من طراز F-16 قرب مضيق هرمز والبنتاغون يرجح إسقاطها من قبل القوات الإيرانية",
+   "headlineEn": "US F-16 crashes near Strait of Hormuz; Pentagon treats it as likely Iranian shootdown",
+   "link": "https://www.iranintl.com/en/liveblog/202612032147",
+   "original": "",
+   "severity": "high",
+   "source": "Iran International",
+   "summaryAr": "تحطمت مقاتلة أمريكية من طراز F-16 قرب مضيق هرمز يوم الجمعة وتم إنقاذ الطيار بواسطة زورق أمريكي غير مأهول وفق صحيفة وول ستريت جورنال. وذكرت صحيفة واشنطن بوست نقلاً عن مسؤول أمريكي أن البنتاغون يتعامل مع الحادث على أنه إسقاط محتمل من القوات الإيرانية بصاروخ أرض-جو. وقال الرئيس ترامب إن الطيار أُنقذ سالماً وإنه في حالة ممتازة.",
+   "summaryEn": "A US F-16 fighter jet crashed near the Strait of Hormuz on Friday and its pilot was rescued by an American unmanned boat, according to the Wall Street Journal. The Washington Post, citing a US official, reported the Pentagon is treating the crash as a likely shootdown by Iranian forces using a surface-to-air missile. President Trump said the pilot was safely rescued and in \"great shape\".",
+   "updatedAt": 1796480335799,
+   "verify": "unconfirmed"
+  },
+  {
    "id": "ajlwxpsl48x11a1qno7e",
    "affectsDubai": false,
    "attachments": [],
@@ -2535,6 +2579,28 @@
    "summaryAr": "أجرى وزراء خارجية وكبار مسؤولين من الدول الست اتصالات هاتفية منفصلة في 17 نوفمبر تناولت خفض التوتر والأمن الإقليمي وسلامة الملاحة البحرية. وجاءت الاتصالات في وقت أعلنت فيه البحرين اعتراض هجوم جوي إيراني آخر. وأعرب وزير خارجية الأردن عن دعمه لسيادة البحرين وأمنها واستقرارها.",
    "summaryEn": "Foreign ministers and senior officials from the six countries held separate telephone talks on 17 November on reducing tensions and on regional security and maritime safety. The contacts came as Bahrain reported intercepting another Iranian aerial attack. Jordan's foreign minister expressed support for Bahrain's sovereignty, security and stability.",
    "updatedAt": 1795190312217
+  },
+  {
+   "id": "fmriumex8dl3yotohxl1",
+   "affectsDubai": false,
+   "attachments": [],
+   "auto": "live",
+   "category": "conflict",
+   "country": "UA",
+   "createdAt": 1796480298631,
+   "date": "2026-12-05",
+   "dubaiNoteAr": "",
+   "dubaiNoteEn": "",
+   "headlineAr": "أوكرانيا تعلن ضرب منشآت روسية لإنتاج الذخيرة وتفيد باستهداف وحدة طائرات مسيّرة في بيرديانسك",
+   "headlineEn": "Ukraine says it struck Russian ammunition production facilities; also reports hit on Berdyansk drone unit",
+   "link": "https://glavnoe.in.ua/en/news-en",
+   "original": "",
+   "severity": "low",
+   "source": "Ukraine Top News (glavnoe.in.ua); Monitor the Situation",
+   "summaryAr": "أكدت هيئة الأركان العامة الأوكرانية نتائج ضربات استهدفت إنتاج الذخيرة الروسي. وفي تطور منفصل، أفادت تقارير بأن قوات الدفاع الجنوبية ضربت مركز قيادة لوحدة روبيكون للطائرات المسيّرة في بيرديانسك المحتلة، وهو ادعاء غير مؤكد مصدره وسائل التواصل الاجتماعي.",
+   "summaryEn": "Ukraine's General Staff confirmed results of strikes on Russian ammunition production. Separately, Southern Defense Forces reportedly hit a Rubicon drone unit command post in occupied Berdyansk, an unverified claim sourced to social media.",
+   "updatedAt": 1796480298631,
+   "verify": "unconfirmed"
   },
   {
    "id": "foad9eikwy2r6unl0aum",
@@ -3488,6 +3554,28 @@
    "updatedAt": 1794821412925
   },
   {
+   "id": "ligbyznyh4h6vy4dfa5e",
+   "affectsDubai": false,
+   "attachments": [],
+   "auto": "live",
+   "category": "conflict",
+   "country": "IR",
+   "createdAt": 1796480296202,
+   "date": "2026-12-05",
+   "dubaiNoteAr": "",
+   "dubaiNoteEn": "",
+   "headlineAr": "تحطم مقاتلة أمريكية من طراز إف-16 قرب مضيق هرمز والبنتاغون يرجح إسقاطها من قبل إيران",
+   "headlineEn": "US F-16 crashes near Hormuz; Pentagon treats it as likely Iranian shootdown",
+   "link": "https://www.iranintl.com/en/liveblog/202612032147",
+   "original": "",
+   "severity": "high",
+   "source": "Iran International",
+   "summaryAr": "تحطمت مقاتلة أمريكية من طراز إف-16 قرب مضيق هرمز يوم الجمعة، وأنقذ قارب أمريكي مسيّر الطيار وفق صحيفة وول ستريت جورنال. وذكرت واشنطن بوست نقلاً عن مسؤول أمريكي أن البنتاغون يتعامل مع الحادث على أنه إسقاط محتمل من القوات الإيرانية بصاروخ أرض-جو. وقال الرئيس ترامب إن الطيار بخير وبحالة ممتازة وإن سبب التحطم غير معروف.",
+   "summaryEn": "A US F-16 went down near the Strait of Hormuz on Friday, and its pilot was rescued by an American unmanned boat, according to the Wall Street Journal. The Washington Post, citing a US official, reported that the Pentagon is treating the crash as a likely shootdown by Iranian forces using a surface-to-air missile. President Trump said the pilot was safe and in \"great shape\", and that the cause was unknown.",
+   "updatedAt": 1796480296202,
+   "verify": "confirmed"
+  },
+  {
    "id": "lmwd5lveacu3y9w3r9bn",
    "affectsDubai": false,
    "attachments": [],
@@ -4235,6 +4323,28 @@
    "summaryAr": "أفادت صحيفة سودان تريبيون في 23 نوفمبر بأن ضربات بطائرات مسيّرة أودت بحياة أربعة أشخاص في الخرطوم وألحقت أضراراً بمجمع تابع للأمم المتحدة. ولم تورد النتائج تفاصيل إضافية بشأن الجهة المنفذة أو حجم الأضرار. وأفادت وكالة فرانس برس في 22 نوفمبر بأن ضربات بطائرات مسيّرة طالت أحياء سكنية في العاصمة، وذكر شهود أن منازل دُمّرت.",
    "summaryEn": "Sudan Tribune reported on 23 November that drone strikes killed four people in Khartoum and damaged a U.N. compound. The report listed in the results gives no further detail on the perpetrator or the extent of the damage. Separately, AFP reported on 22 November that drone strikes hit residential areas in the capital, and witnesses described homes destroyed.",
    "updatedAt": 1795408570251,
+   "verify": "confirmed"
+  },
+  {
+   "id": "rd1s0s4ume83j8xenw3x",
+   "affectsDubai": false,
+   "attachments": [],
+   "auto": "live",
+   "category": "conflict",
+   "country": "UA",
+   "createdAt": 1796480298162,
+   "date": "2026-12-05",
+   "dubaiNoteAr": "",
+   "dubaiNoteEn": "",
+   "headlineAr": "روسيا تطلق نحو 49 صاروخاً على أوكرانيا خلال الليل وتصيب محطة كانيف للطاقة الحرارية ومواقع في كييف",
+   "headlineEn": "Russia fires about 49 missiles at Ukraine overnight, hitting Kaniv power plant and Kyiv sites",
+   "link": "https://monitor-the-situation.com/ukraine",
+   "original": "",
+   "severity": "high",
+   "source": "Monitor the Situation; Ukraine Top News (glavnoe.in.ua)",
+   "summaryAr": "أطلقت روسيا نحو 49 صاروخاً وطائرة مسيّرة، من بينها صواريخ Kh-101 وS-400 وزيركون وإسكندر-إم. وأفادت القوات الجوية الأوكرانية بإسقاط 25 صاروخ كروز من طراز Kh-101 و92 من أصل 123 طائرة مسيّرة، مع تسجيل إصابات في 36 موقعاً. وتضررت محطة كانيف للطاقة الحرارية وموقعان صناعيان في كييف، وقال الرئيس زيلينسكي إن أربعة أشخاص قُتلوا رغم إسقاط جميع صواريخ كروز.",
+   "summaryEn": "Russia launched roughly 49 missiles and drones, including Kh-101, S-400, Zircon and Iskander-M. Ukraine's Air Force says it shot down 25 Kh-101 cruise missiles and 92 of 123 drones, with hits recorded at 36 locations. The Kaniv Thermal Power Plant and two industrial sites in Kyiv were hit, and Zelenskyy said four people were killed although all cruise missiles were shot down.",
+   "updatedAt": 1796480298162,
    "verify": "confirmed"
   },
   {
@@ -5171,6 +5281,28 @@
    "updatedAt": 1794902054123
   },
   {
+   "id": "xb2kfn0k6dlrg0eg6fj6",
+   "affectsDubai": false,
+   "attachments": [],
+   "auto": "live",
+   "category": "conflict",
+   "country": "IR",
+   "createdAt": 1796480296888,
+   "date": "2026-12-05",
+   "dubaiNoteAr": "",
+   "dubaiNoteEn": "",
+   "headlineAr": "القيادة المركزية الأمريكية تدمر مسيّرة بحرية إيرانية ثانية لزرع الألغام في هرمز خلال أسبوع",
+   "headlineEn": "CENTCOM strikes second Iranian mine-laying sea drone in Hormuz within a week",
+   "link": "https://indianexpress.com/article/world/us-iran-war-live-updates-f-16-crashes-near-hormuz-tehran-renews-threat-oil-exports-shipping-pakistan-talks-latest-10992315/",
+   "original": "",
+   "severity": "high",
+   "source": "The Indian Express",
+   "summaryAr": "أعلنت القيادة المركزية الأمريكية أن قواتها دمرت مسيّرة بحرية إيرانية كانت تحاول زرع ألغام في مضيق هرمز. وأطلق الحرس الثوري المسيّرة من منطقة الساحل الأوسط لإيران. وأضافت القيادة أنها دمرت مسيّرة مماثلة في 29 نوفمبر.",
+   "summaryEn": "US Central Command said its forces struck an Iranian sea drone attempting to lay mines in the Strait of Hormuz. It was launched by the IRGC from Iran's central coastal region. CENTCOM said a similar drone was destroyed on November 29.",
+   "updatedAt": 1796480296888,
+   "verify": "unconfirmed"
+  },
+  {
    "id": "xei0u8p35pd2lku512jn",
    "affectsDubai": false,
    "attachments": [],
@@ -5395,10 +5527,10 @@
   "BH": {
    "auto": "live",
    "level": "high",
-   "noteAr": "لا يزال التنبيه الصادر عن السفارة الأمريكية في 2 ديسمبر يشير إلى خطر الهجمات المسلحة الإيرانية والحوثية على المنشآت والمسؤولين الأمريكيين، عقب الضربات الإيرانية المتكررة على البحرين في نوفمبر. ولا تورد نتائج الفترة من 29 نوفمبر إلى 5 ديسمبر ضربات إيرانية جديدة على البحرين، إلا أن الهجمات الحوثية على الرياض واستمرار التوتر الإقليمي يبقيان مستوى الخطر على البعثات الدبلوماسية مرتفعاً.",
-   "noteEn": "The 2 December US Embassy advisory continues to cite the threat of Iranian and Houthi armed attacks on US facilities and officials, following repeated Iranian strikes on Bahrain in November. The results for 29 November to 5 December report no new Iranian strikes on Bahrain, but Houthi attacks on Riyadh and ongoing regional tension keep the risk to diplomatic missions elevated.",
+   "noteAr": "لم ترد في النتائج أي أحداث أمنية ذات صلة مؤرخة في 5 ديسمبر 2026، إذ إن أحدث المواد مؤرخة في 4 ديسمبر أو قبله. ويبقى مستوى التهديد مرتفعاً لأن تحذير السفارة الأمريكية الصادر في 2 ديسمبر لا يزال يشير إلى احتمال وقوع هجمات إيرانية وحوثية، عقب الضربات الإيرانية المتكررة على البحرين في نوفمبر واستمرار الهجمات الحوثية على المملكة العربية السعودية.",
+   "noteEn": "No new security-relevant events dated 2026-12-05 appear in the results; the latest items are dated 4 December or earlier. The level stays high because the 2 December US Embassy advisory still cites possible Iranian and Houthi attacks, following repeated Iranian strikes on Bahrain in November and continued Houthi attacks on Saudi Arabia.",
    "trend": "steady",
-   "updatedAt": 1796437636757
+   "updatedAt": 1796480317061
   },
   "CA": {
    "auto": "live",
@@ -5418,10 +5550,10 @@
     "type": "cg",
     "updatedAt": 1794821388181
    },
-   "noteAr": "استمرت الإشارات العسكرية حول اليابان وتايوان هذا الأسبوع، ومنها الدوريات الجوية في بحر الصين الشرقي ودوريات خفر السواحل شرق تايوان، لكن التقارير لا تُظهر أي تهديد مباشر للبعثات الدبلوماسية الأجنبية في الصين. ولم يتم رصد أي صلة بمصالح دولة الإمارات.",
-   "noteEn": "Military signaling around Japan and Taiwan continued this week, including East China Sea air patrols and coast guard patrols east of Taiwan, but the reporting shows no direct threat to foreign diplomatic missions in China. No link to UAE interests was identified.",
+   "noteAr": "لا توجد في نتائج البحث أحداث مؤهلة بتاريخ 2026-12-05، إذ إن أحدث المواد مؤرخة في 2026-12-04 أو قبل ذلك وتتعلق بدوريات جوية في بحر الصين الشرقي وتوتر العلاقات مع اليابان وجداول دبلوماسية اعتيادية. ولا تُظهر التقارير وجود تهديد مباشر للبعثات الدبلوماسية الأجنبية في الصين ولم يتم رصد أي صلة بمصالح دولة الإمارات.",
+   "noteEn": "No qualifying events dated 2026-12-05 appear in the search results; the most recent items are dated 2026-12-04 or earlier and concern East China Sea air patrols, tensions with Japan and routine diplomatic scheduling. The reporting shows no direct threat to foreign diplomatic missions in China and no identified link to UAE interests.",
    "trend": "steady",
-   "updatedAt": 1796437763556
+   "updatedAt": 1796480338424
   },
   "EG": {
    "auto": "live",
@@ -5433,10 +5565,10 @@
     "type": "cg",
     "updatedAt": 1794821288594
    },
-   "noteAr": "لا تُظهر النتائج أي تهديد مباشر للبعثات الدبلوماسية داخل الأراضي المصرية، وتمثلت أبرز تطورات الأسبوع في الخلاف الدبلوماسي بين مصر وهولندا بشأن السفارتين، والغضب الشعبي إثر انفجار ناقلة الوقود في القاهرة، واستمرار التوتر الإقليمي المرتبط بإيران والحوثيين. ويعكس المستوى هذه البيئة الإقليمية الأوسع وجهود مصر الدبلوماسية المستمرة لخفض التصعيد.",
-   "noteEn": "No results show a direct threat to diplomatic missions on Egyptian territory; the week's main developments were the Egypt-Netherlands embassy dispute, public anger over the Cairo tanker explosion, and continued regional tension involving Iran and the Houthis. The level reflects this wider regional environment and Egypt's ongoing diplomatic de-escalation efforts.",
+   "noteAr": "لم تتضمن نتائج البحث أي حدث ذي صلة أمنية مؤرخ في 2026-12-05، ولم تُظهر أي تهديد مباشر للبعثات الدبلوماسية داخل الأراضي المصرية. ويعكس المستوى المتوسط التوتر الإقليمي الأوسع المرتبط بإيران والحوثيين، واستمرار الاحتكاك بين مصر وإثيوبيا، وكارثة صهريج الوقود الأخيرة في القاهرة، في مقابل استمرار الجهود الدبلوماسية المصرية لخفض التصعيد.",
+   "noteEn": "None of the search results report a security-relevant event dated 2026-12-05, and none show a direct threat to diplomatic missions on Egyptian territory. The medium level reflects the wider regional tension involving Iran and the Houthis, ongoing Egypt-Ethiopia friction and the recent Cairo tanker disaster, offset by Egypt's continued diplomatic de-escalation efforts.",
    "trend": "steady",
-   "updatedAt": 1796437767987
+   "updatedAt": 1796480341592
   },
   "ES": {
    "auto": "live",
@@ -5456,18 +5588,18 @@
     "type": "cg",
     "updatedAt": 1794821347400
    },
-   "noteAr": "يتسع القتال في تيغراي وعلى الحدود الإريترية وفي أمهرة، بما في ذلك ضربة بطائرة مسيّرة نفذها متمردون على قاعدة بحر دار الجوية، فيما تفيد السودان برصد حشود على حدودها مع إثيوبيا. ويمثل ذكر بيان حركة فانو للمصالح الإماراتية مؤشر خطر خطابياً جديداً، وإن لم تُسجَّل أي تهديدات مباشرة ضد البعثات الدبلوماسية.",
-   "noteEn": "Fighting is widening across Tigray, the Eritrean border and Amhara, including a rebel drone strike on the Bahir Dar air base, while Sudan reports buildups on its border with Ethiopia. The AFNM statement naming UAE interests is a new rhetorical risk indicator, although no direct threat against diplomatic missions has been reported.",
-   "trend": "up",
-   "updatedAt": 1796437644699
+   "noteAr": "لا تتضمن النتائج أي أحداث أمنية جديدة بتاريخ 2026-12-05، إذ إن أحدث المواد مؤرخة في 3 ديسمبر أو قبله وهي إما محفوظة مسبقاً أو خارج النطاق الزمني. ويبقى المستوى مرتفعاً نظراً لاستمرار القتال في تيغراي وأمهرة وعلى الحدود مع إريتريا، وما أُفيد عن حشود سودانية على الحدود، مع عدم الإبلاغ عن أي تهديد مباشر للبعثات الدبلوماسية.",
+   "noteEn": "No new security events dated 2026-12-05 appear in the results; the latest items are dated 3 December or earlier and are already saved or fall outside the date window. The situation stays high given continued fighting in Tigray, Amhara and along the Eritrean border, Sudan's reported border buildups, and no reported direct threat against diplomatic missions.",
+   "trend": "steady",
+   "updatedAt": 1796480304871
   },
   "FR": {
    "auto": "live",
    "level": "medium",
-   "noteAr": "لا تتضمن نتائج البحث أي أحداث مؤهلة بتاريخ 2026-12-05، ولذلك لم يتم إدراج أي بنود. وتشمل المؤشرات الخلفية احتجاجات نقابية وطلابية مستمرة وإن كانت في تراجع (48 ألف متظاهر على مستوى البلاد في 1 ديسمبر بحسب وزارة الداخلية، مقارنة بذروة 5 نوفمبر)، وتقارير عن حملات تضليل وهجمات سيبرانية روسية وإيرانية قبيل الانتخابات الرئاسية 2027، وتوتراً دبلوماسياً مع روسيا، دون وجود مؤشر على تهديد مباشر للبعثات الدبلوماسية.",
-   "noteEn": "No qualifying events dated 2026-12-05 appear in the search results, so no items are reported. Background indicators include waning but ongoing union and student protests (48,000 nationwide on 1 December per the Interior Ministry, down from a November 5 peak), reported Russian and Iranian disinformation and cyber interference ahead of the 2027 presidential election, and diplomatic friction with Russia, but none point to a direct threat against diplomatic missions.",
+   "noteAr": "لا تتضمن نتائج البحث أي حدث أمني ذي صلة مؤرخ في 2026-12-05، ولذلك لم تُدرج أي بنود. وتتمثل المؤشرات الخلفية في استمرار الاحتجاجات النقابية والطلابية مع تراجع حدتها (48 ألف مشارك على المستوى الوطني في 1 ديسمبر وفق وزارة الداخلية، مقابل ذروة في 5 نوفمبر)، وما أُفيد عن تدخل وحملات تضليل وهجمات سيبرانية روسية وإيرانية قبل الانتخابات الرئاسية 2027، والتوتر الدبلوماسي مع روسيا، ولا يشير أي منها إلى تهديد مباشر للبعثات الدبلوماسية.",
+   "noteEn": "None of the search results report a security-relevant event dated 2026-12-05, so no items are listed. Background indicators remain waning but ongoing union and student protests (48,000 nationwide on 1 December per the Interior Ministry, down from the 5 November peak), reported Russian and Iranian disinformation and cyber interference ahead of the 2027 presidential election, and diplomatic friction with Russia, none of which indicates a direct threat against diplomatic missions.",
    "trend": "steady",
-   "updatedAt": 1796437987923
+   "updatedAt": 1796480345755
   },
   "IL": {
    "auto": "live",
@@ -5479,10 +5611,10 @@
     "type": "cg",
     "updatedAt": 1794821327271
    },
-   "noteAr": "يظل المستوى مرتفعاً بسبب استمرار التقارير عن ضغوط إسرائيلية لتنفيذ ضربات ضد إيران، واستمرار العمليات في غزة ولبنان، وتصاعد التوتر السياسي مع حشد نتنياهو أنصاره ضد ائتلاف آيزنكوت المحتمل قبل مهلة 6 ديسمبر. ولا يظهر في النتائج أي تهديد مباشر للبعثات الدبلوماسية في دبي أو دولة الإمارات.",
-   "noteEn": "The level remains high due to continued reports of Israeli pressure for strikes on Iran, ongoing operations in Gaza and Lebanon, and rising political tension as Netanyahu mobilizes supporters against Eisenkot's prospective coalition ahead of the December 6 deadline. No direct threat to diplomatic missions in Dubai or the UAE appears in the results.",
+   "noteAr": "يبقى المستوى مرتفعاً بسبب تصاعد المواجهات بين الولايات المتحدة وإيران قرب مضيق هرمز، واستمرار العمليات في غزة ولبنان والمنطقة العازلة مع سوريا، والتوتر السياسي قبيل انتهاء مهلة تكليف آيزنكوت في 6 ديسمبر. ولا يوجد في النتائج تهديد مباشر للبعثات الدبلوماسية في دبي أو دولة الإمارات، وقد أُفيد في 3 ديسمبر باستئناف رحلات فلاي دبي إلى إسرائيل.",
+   "noteEn": "The level remains high because of intensifying US-Iran fighting around Hormuz, ongoing operations in Gaza, Lebanon and the Syrian buffer zone, and political tension ahead of Eisenkot's 6 December mandate deadline. No direct threat to diplomatic missions in Dubai or the UAE appears in the results, and Flydubai's resumption of flights to Israel was reported on 3 December.",
    "trend": "steady",
-   "updatedAt": 1796437661574
+   "updatedAt": 1796480319048
   },
   "IN": {
    "auto": "live",
@@ -5491,6 +5623,14 @@
    "noteEn": "Bomb threats against Parliament, the Delhi Assembly and the MCD, political tension over the Delimitation Bill, and continued attacks on ships with Indian crew in the Strait of Hormuz keep the level at medium. The results show no direct threat to diplomatic missions.",
    "trend": "steady",
    "updatedAt": 1796437786211
+  },
+  "IQ": {
+   "auto": "live",
+   "level": "medium",
+   "noteAr": "لا توجد في النتائج أحداث أمنية ذات صلة مؤرخة في 2026-12-05؛ إذ تشير أحدث التقارير (من 2 إلى 4 ديسمبر) إلى خلاف بين بغداد وأربيل حول السيطرة على الحدود والنفط مع التوصل إلى اتفاق بشأن ثلاث من أربع قضايا، وإلى تجمع جماهيري كبير مؤيد للحكومة لأنصار الصدر في بغداد يوم 4 ديسمبر. وتبقى المخاطر الكامنة قائمة بسبب مساعي نزع سلاح الفصائل المدعومة من إيران والهجوم بطائرة مسيّرة على حقل خور مور للغاز في 2026-11-08، دون أن تشير النتائج إلى تهديد مباشر للبعثات الدبلوماسية.",
+   "noteEn": "No security-relevant events dated 2026-12-05 appear in the results; the most recent reporting (2-4 December) describes a Baghdad-Erbil dispute over border and oil control, with agreement reached on three of four issues, and a large pro-government Sadr rally in Baghdad on 4 December. Underlying risks remain from efforts to disarm Iran-backed militias and a drone attack on the Khor Mor gas field on 2026-11-08, but nothing in the results indicates a direct threat to diplomatic missions.",
+   "trend": "steady",
+   "updatedAt": 1796480300779
   },
   "IR": {
    "auto": "live",
@@ -5502,10 +5642,10 @@
     "type": "cg",
     "updatedAt": 1794821332436
    },
-   "noteAr": "تواصل إيران هجماتها وحوادث الألغام ضد الملاحة في هرمز، وقد هددت بعرقلة صادرات النفط الخليجية واستهداف المصالح الأمريكية العسكرية والمدنية في المنطقة، فيما يقول ترامب إنه لم يعد يسعى إلى اتفاق. وتبقي هذه التهديدات، إلى جانب التهديدات السابقة ضد منشآت النفط الخليجية وشبكات دبي، مستوى الخطر على دولة الإمارات وبعثاتها الدبلوماسية حرجاً.",
-   "noteEn": "Iran continues attacks and mine strikes on Hormuz shipping, has threatened to block Gulf oil exports and target US civilian and military interests in the region, and Trump says he is no longer seeking a deal. These threats, with the earlier threats against Gulf oil facilities and Dubai networks, keep the risk to the UAE and its diplomatic missions at critical.",
+   "noteAr": "تتواصل الأعمال العدائية النشطة بين الولايات المتحدة وإيران حول مضيق هرمز، ومنها إسقاط إيراني محتمل لمقاتلة أمريكية من طراز إف-16 ومحاولات مستمرة لزرع الألغام واستهداف الناقلات. وتبقى التهديدات الإيرانية السابقة ضد منشآت النفط الخليجية والشبكات في دبي قائمة، ولا يوجد وقف لإطلاق النار رغم تجدد عروض الوساطة.",
+   "noteEn": "Active US-Iran hostilities continue around Hormuz, including a likely Iranian shootdown of a US F-16, ongoing mine-laying attempts and tanker strikes. Earlier Iranian threats against Gulf oil facilities and Dubai networks remain in force, and no ceasefire is in place despite renewed mediation offers.",
    "trend": "steady",
-   "updatedAt": 1796437617232
+   "updatedAt": 1796480297320
   },
   "LB": {
    "auto": "live",
@@ -5517,26 +5657,26 @@
     "type": "cg",
     "updatedAt": 1794821318755
    },
-   "noteAr": "استمرت الاحتجاجات التي يقودها حزب الله على إحالة مجلس الوزراء في 1 كانون الأول/ديسمبر أربعة أيام متتالية، وأغلقت طرقاً قرب مطار بيروت واشتبكت مع الجيش وأسفرت عن مقتل جندي، فيما يتوعد الحزب بمزيد من التصعيد. ولا تذكر النتائج تهديداً مباشراً للبعثات الدبلوماسية، لكن المواجهة بين الحزب والدولة واستمرار النشاط العسكري الإسرائيلي في الجنوب يُبقيان مستوى المخاطر مرتفعاً.",
-   "noteEn": "Hezbollah-led protests over the Dec. 1 cabinet referral have run four consecutive days, blocking roads near Beirut airport, clashing with the army and leaving a soldier dead, while Hezbollah vows further escalation. The results report no direct threat to diplomatic missions, but the Hezbollah-state confrontation and ongoing Israeli military activity in the south keep the risk elevated.",
-   "trend": "up",
-   "updatedAt": 1796437662699
+   "noteAr": "لا تتضمن النتائج أي أحداث جديدة مؤرخة في 2026-12-05. وتتعلق أحدث التقارير الصادرة بتاريخ 2026-12-04 وفي الساعات الأولى من 2026-12-05 بالاحتجاجات التي يقودها حزب الله منذ 1 ديسمبر، ومنها قطع الطرق قرب مطار بيروت واستهداف الجنود بالقنابل اليدوية والألعاب النارية واستمرار القصف الإسرائيلي في الجنوب. وهذه التطورات مسجلة مسبقاً ولم تُشر النتائج إلى تهديد مباشر للبعثات الدبلوماسية، لذا يبقى مستوى الخطر مرتفعاً مع اتجاه مستقر إلى حين ورود مستجدات مؤكدة.",
+   "noteEn": "The results contain no new events dated 2026-12-05. The latest reports from 2026-12-04 and the early hours of 2026-12-05 cover the Hezbollah-led protests that began Dec. 1: road blockades near Beirut airport, grenade and firework attacks on soldiers, and continued Israeli shelling in the south. These developments are already saved, and the results report no direct threat to diplomatic missions, so the risk stays high but the trend is steady pending confirmed new developments.",
+   "trend": "steady",
+   "updatedAt": 1796480310715
   },
   "LY": {
    "auto": "live",
    "level": "medium",
-   "noteAr": "يتصاعد امتداد الصراع الروسي الأوكراني إلى ليبيا، إذ تتهم القيادة العامة في الشرق جهات أوكرانية في الغرب الليبي، وتقدم روسيا احتجاجات رسمية، وأُفيد بتأجيل القمة الأفريقية التركية في طرابلس وسط احتجاجات. ولم ترد في النتائج أي تهديدات مباشرة للبعثات الدبلوماسية، لذا يبقى المستوى متوسطاً مع اتجاه تصاعدي.",
-   "noteEn": "Spillover of the Russia-Ukraine conflict into Libya is escalating, with the eastern command now blaming Ukrainian entities in western Libya, Russia lodging protests, and the Africa-Turkey summit in Tripoli reportedly postponed amid protests. No direct threat to diplomatic missions is reported in the results, so the level stays medium with an upward trend.",
-   "trend": "up",
-   "updatedAt": 1796437743699
+   "noteAr": "لا تتضمن النتائج أي أحداث أمنية مستقلة مؤرخة في 5 ديسمبر 2026؛ فأحدث المواد هي تنبيه السفارة الأمريكية بتاريخ 4 ديسمبر بشأن مخاطر موسم الأعياد، إضافة إلى تقارير سابقة عن هجمات الطائرات المسيّرة على ميناء بنغازي وهي إما محفوظة مسبقاً أو خارج النطاق الزمني. ويبقى مستوى المخاطر مرتفعاً نسبياً بسبب امتداد تداعيات النزاع الروسي الأوكراني والانقسام السياسي والتحذير من احتمال استهداف جماعات متطرفة لأماكن تجمع الأجانب، دون الإبلاغ عن تهديد مباشر للبعثات الدبلوماسية.",
+   "noteEn": "No distinct security events dated 2026-12-05 appear in the results; the latest items are the 4 December U.S. Embassy holiday-season alert and earlier reporting on the Benghazi port drone attacks, which are already saved or outside the date range. Russia-Ukraine spillover, political division, and the warning that extremist groups may target places where foreigners gather keep risk elevated, but no direct threat to diplomatic missions is reported.",
+   "trend": "steady",
+   "updatedAt": 1796480333240
   },
   "PK": {
    "auto": "live",
    "level": "high",
-   "noteAr": "لا يزال العنف المسلح مرتفعاً مع تسجيل 135 هجوماً في نوفمبر وزيادة الهجمات واستخدام الطائرات الرباعية في خيبر بختونخوا واستمرار نشاط جيش تحرير بلوشستان، رغم تراجع إجمالي الهجمات للشهر الثاني. ويضيف نشر القوات الباكستانية في السعودية بعداً إقليمياً، ولم يُبلغ عن أي تهديد مباشر للبعثات الدبلوماسية.",
-   "noteEn": "Militant violence remains elevated, with 135 attacks in November, rising attacks and quadcopter use in Khyber Pakhtunkhwa, and continued BLA activity in Balochistan, though overall attacks fell for a second month. Pakistan's troop deployment to Saudi Arabia adds a regional dimension, and no direct threat to diplomatic missions was reported.",
-   "trend": "steady",
-   "updatedAt": 1796437690141
+   "noteAr": "يشير هجوم احتجاز الرهائن الكبير على مشروع ريكو ديك في بلوشستان، الذي طال أجانب وما زال مستمراً مع بقاء نحو عشرين رهينة، إلى تصعيد خطير ضد المصالح المرتبطة بالأجانب، إضافة إلى العنف المسلح المرتفع في خيبر بختونخوا وبلوشستان. ولم يُبلَّغ عن تهديد مباشر للبعثات الدبلوماسية، بينما يضيف نشر القوات الباكستانية في السعودية بعداً إقليمياً.",
+   "noteEn": "A major hostage-taking attack on the Reko Diq project in Balochistan, involving foreign nationals and ongoing with about two dozen hostages still held, signals a serious escalation against foreign-linked interests, on top of elevated militant violence in Khyber Pakhtunkhwa and Balochistan. No direct threat to diplomatic missions was reported, and Pakistan's troop deployment to Saudi Arabia adds a regional dimension.",
+   "trend": "up",
+   "updatedAt": 1796480326533
   },
   "QA": {
    "auto": "live",
@@ -5571,10 +5711,10 @@
   "SA": {
    "auto": "live",
    "level": "high",
-   "noteAr": "تتواصل هجمات الحوثيين بالصواريخ والطائرات المسيّرة على السعودية بشكل شبه يومي، وفي 3 ديسمبر أصابت شظايا صاروخ معترض حي العليا في وسط الرياض لأول مرة وأدت إلى إصابة أربعة أشخاص دون إنذار مسبق بحسب السكان. ويزيد هذا التصعيد نحو المركز الدبلوماسي والتجاري للعاصمة المخاطر على البعثات والعاملين فيها، وإن لم يُبلَّغ عن تهديد مباشر للبعثات الدبلوماسية.",
-   "noteEn": "Houthi missile and drone attacks on Saudi Arabia continue almost daily, and on 3 December debris from an intercepted missile hit central Riyadh's Al-Olaya district for the first time, injuring four, with residents reporting no warning. The escalation toward the diplomatic and commercial centre of the capital raises the risk to missions and personnel, though no direct threat to diplomatic missions is reported.",
+   "noteAr": "تتواصل الهجمات الصاروخية وبالطائرات المسيّرة التي تشنها جماعة الحوثي على المملكة العربية السعودية بشكل شبه يومي، وفي 3 ديسمبر أصابت شظايا صاروخ جوال تم اعتراضه برج التعاونية في حي العليا بالرياض وأسفرت عن إصابة أربعة أشخاص، وهي أول ضربة تصل إلى وسط المدينة. ولا تتضمن نتائج البحث أي أحداث جديدة بتاريخ 5 ديسمبر 2026، ولم يُبلَّغ عن تهديد مباشر للبعثات الدبلوماسية، إلا أن التصعيد نحو المركز الدبلوماسي والتجاري في الرياض يُبقي مستوى المخاطر على البعثات والعاملين فيها مرتفعاً.",
+   "noteEn": "Houthi missile and drone attacks on Saudi Arabia continue almost daily, and on 3 December debris from an intercepted cruise missile struck Tawuniya Tower in Riyadh's Olaya district, injuring four, the first strike to reach the city centre. The search results contain no new events dated 5 December 2026, and no direct threat to diplomatic missions is reported, but the escalation toward Riyadh's diplomatic and commercial centre keeps the risk to missions and personnel elevated.",
    "trend": "up",
-   "updatedAt": 1796437691388
+   "updatedAt": 1796480311489
   },
   "SD": {
    "auto": "live",
@@ -5594,10 +5734,10 @@
   "SO": {
    "auto": "live",
    "level": "critical",
-   "noteAr": "يبقى مستوى التهديد حرجاً بسبب أمر الصومال في 19 نوفمبر بمغادرة السفير الإماراتي واتهاماته للإمارات بالتدخل، وقد تفاقم ذلك بتقرير عن ضربات إماراتية سرية بطائرات مسيّرة أودت بمدنيين وفق ما ورد. كما يديم الخطر استمرار الخلاف الانتخابي والدستوري غير المحسوم، وانتهاء ولاية بعثة أوسوم في 31 ديسمبر، واستمرار تهديد حركة الشباب، وتصاعد القرصنة.",
-   "noteEn": "The level stays critical because of Somalia's 19 November order for the UAE ambassador to leave and its accusations of UAE interference, now compounded by a report of covert UAE drone strikes reportedly killing civilians. The unresolved electoral and constitutional dispute, the AUSSOM mandate expiring on 31 December, the persistent al-Shabaab threat and surging piracy also sustain the risk.",
+   "noteAr": "يبقى مستوى التهديد حرجاً بسبب أمر الصومال في 19 نوفمبر بمغادرة السفير الإماراتي واتهاماته للإمارات بالتدخل والتقارير عن ضربات جوية سرية بطائرات مسيّرة منسوبة إلى الإمارات، ولا مؤشرات على التهدئة بحسب تقارير 3 ديسمبر. كما يستمر الخطر بفعل النزاع الانتخابي والدستوري غير المحسوم (جلسة مشتركة للبرلمان دُعي إليها في 5 ديسمبر بشأن تعديلات قوانين الانتخابات يعدّها نواب المعارضة غير قانونية)، وانتهاء ولاية بعثة الاتحاد الأفريقي (أوسوم) في 31 ديسمبر، واستمرار تهديد حركة الشباب، وتصاعد القرصنة.",
+   "noteEn": "The level stays critical because of Somalia's 19 November order for the UAE ambassador to leave, its accusations of UAE interference and the reported covert UAE drone strikes, with no sign of de-escalation in the 3 December reporting. The unresolved electoral and constitutional dispute (a joint parliament session on election-law changes called for 5 December that opposition MPs call illegal), the AUSSOM mandate expiring on 31 December, the persistent al-Shabaab threat and surging piracy also sustain the risk.",
    "trend": "steady",
-   "updatedAt": 1796437615206
+   "updatedAt": 1796480303847
   },
   "TR": {
    "auto": "live",
@@ -5617,10 +5757,10 @@
     "type": "cg",
     "updatedAt": 1794821360032
    },
-   "noteAr": "أضرت الضربات الروسية في 1 و2 ديسمبر بمقر إقامة السفير البريطاني والسفارة الألمانية في كييف، إضافة إلى الأضرار السابقة التي لحقت بالمقرات الدبلوماسية النمساوية والهولندية، وباتت الهجمات النهارية تطال وسط كييف. ومع تكرار استهداف المباني الدبلوماسية واستهداف الجسور والبنية التحتية للطاقة وتعثر جهود السلام، ارتفع الخطر على البعثات الدبلوماسية مقارنة بالتقييم السابق.",
-   "noteEn": "Russian strikes on 1 and 2 December damaged the British ambassador's residence and the German embassy in Kyiv, adding to earlier damage to the Austrian and Dutch diplomatic properties, and daytime attacks are now hitting central Kyiv. With diplomatic buildings repeatedly struck, bridges and energy infrastructure targeted, and peace efforts deadlocked, the risk to diplomatic missions has risen from the previous assessment.",
-   "trend": "up",
-   "updatedAt": 1796437719544
+   "noteAr": "تواصل روسيا هجماتها الواسعة بالصواريخ والطائرات المسيّرة على كييف والبنية التحتية للطاقة، إذ جاء هجوم 5 ديسمبر بعد ضربات ألحقت أضراراً بمقر إقامة السفير البريطاني وبالسفارة الألمانية، كما وصلت الضربات إلى مناطق غربية مثل موكاتشيفو. ولم يُسجَّل في 5 ديسمبر ضرر جديد بالمقار الدبلوماسية، إلا أن نمط الهجمات في حي السفارات في كييف وتعثر جهود السلام يُبقيان الخطر على البعثات عند أعلى مستوى.",
+   "noteEn": "Russia continues large-scale missile and drone attacks on Kyiv and energy infrastructure, with the 5 December barrage following strikes that damaged the British ambassador's residence and the German embassy, and strikes now reaching western areas such as Mukachevo. No new damage to diplomatic premises is reported for 5 December, but the pattern of attacks in Kyiv's embassy district and deadlocked peace efforts keep the risk to missions at the highest level.",
+   "trend": "steady",
+   "updatedAt": 1796480298950
   },
   "US": {
    "auto": "live",
@@ -5632,10 +5772,10 @@
     "type": "cg",
     "updatedAt": 1794821221917
    },
-   "noteAr": "لا يزال النزاع بين الولايات المتحدة وإيران دون حل، مع حصار بحري أمريكي ومحاولات زرع ألغام وانفجارات ناقلات في مضيق هرمز وتهديدات إيرانية بالرد على المصالح الأمريكية في المنطقة. ولم يُسجَّل هذا الأسبوع تهديد مباشر جديد للبعثات الدبلوماسية، لذا يبقى المستوى مرتفعاً والاتجاه مستقراً.",
-   "noteEn": "The US-Iran conflict remains unresolved, with a US naval blockade, mine-laying attempts and tanker explosions in the Strait of Hormuz, and Iranian threats of retaliation against US interests in the region. No new direct threat against diplomatic missions is reported this week, so the level stays high with a steady trend.",
-   "trend": "steady",
-   "updatedAt": 1796437740677
+   "noteAr": "يزيد الإسقاط المحتمل لمقاتلة أمريكية من طراز F-16 على يد إيران قرب هرمز، وانفجارات الألغام الجديدة في الناقلات، وتحذير ترامب من ضربات جديدة مقابل تهديدات الحرس الثوري برد أقوى، من مخاطر التصعيد. ويستمر النشاط السيبراني المرتبط بإيران ضد أهداف أمريكية، ويبقى المستوى مرتفعاً مع اتجاه تصاعدي.",
+   "noteEn": "The suspected Iranian shootdown of a US F-16 near Hormuz, new tanker mine explosions and Trump's warning of renewed strikes against IRGC threats of a stronger response raise the risk of escalation. Iranian-linked cyber activity against US targets continues, and the level remains high with an upward trend.",
+   "trend": "up",
+   "updatedAt": 1796480336216
   }
  },
  "briefs": {
@@ -6151,17 +6291,17 @@
    "start": "2026-11-23"
   },
   "2026-11-30": {
-   "count": 62,
+   "count": 68,
    "countries": 15,
-   "critical": 4,
+   "critical": 5,
    "dubai": 5,
    "end": "2026-12-06",
-   "high": 23,
-   "low": 11,
+   "high": 27,
+   "low": 12,
    "medium": 24,
    "parts": 1,
-   "savedAt": 1796437790065,
-   "sig": "1867zb6",
+   "savedAt": 1796480339794,
+   "sig": "6zp4nd",
    "start": "2026-11-30"
   }
  },
@@ -9655,6 +9795,114 @@
      "affectsDubai": false,
      "attachments": [],
      "auto": "live",
+     "category": "conflict",
+     "country": "US",
+     "createdAt": 1796480335799,
+     "date": "2026-12-05",
+     "headlineAr": "تحطم مقاتلة أمريكية من طراز F-16 قرب مضيق هرمز والبنتاغون يرجح إسقاطها من قبل القوات الإيرانية",
+     "headlineEn": "US F-16 crashes near Strait of Hormuz; Pentagon treats it as likely Iranian shootdown",
+     "id": "a78imyth4ps405buveeq",
+     "link": "https://www.iranintl.com/en/liveblog/202612032147",
+     "severity": "high",
+     "source": "Iran International",
+     "summaryAr": "تحطمت مقاتلة أمريكية من طراز F-16 قرب مضيق هرمز يوم الجمعة وتم إنقاذ الطيار بواسطة زورق أمريكي غير مأهول وفق صحيفة وول ستريت جورنال. وذكرت صحيفة واشنطن بوست نقلاً عن مسؤول أمريكي أن البنتاغون يتعامل مع الحادث على أنه إسقاط محتمل من القوات الإيرانية بصاروخ أرض-جو. وقال الرئيس ترامب إن الطيار أُنقذ سالماً وإنه في حالة ممتازة.",
+     "summaryEn": "A US F-16 fighter jet crashed near the Strait of Hormuz on Friday and its pilot was rescued by an American unmanned boat, according to the Wall Street Journal. The Washington Post, citing a US official, reported the Pentagon is treating the crash as a likely shootdown by Iranian forces using a surface-to-air missile. President Trump said the pilot was safely rescued and in \"great shape\".",
+     "updatedAt": 1796480335799
+    },
+    {
+     "affectsDubai": false,
+     "attachments": [],
+     "auto": "live",
+     "category": "terror",
+     "country": "PK",
+     "createdAt": 1796480326173,
+     "date": "2026-12-05",
+     "headlineAr": "هجوم على مشروع ريكو ديك في تشاغي: مقتل خمسة واحتجاز رهائن وفق رئيس الوزراء",
+     "headlineEn": "Reko Diq project attack in Chagai: five killed, hostages held, PM says",
+     "id": "3b4iqolesiprmaktf853",
+     "link": "https://pakobserver.net/top-news/",
+     "severity": "critical",
+     "source": "Pakistan Observer; Business Recorder; Liveuamap",
+     "summaryAr": "أسفر هجوم على معسكر مشروع ريكو ديك في تشاغي ببلوشستان عن مقتل خمسة أشخاص ومقتل ثلاثة إرهابيين، وفق صحيفة باكستان أوبزرفر. وذُكر أن أجانب كانوا بين عدد من الأشخاص الذين احتُجزوا رهائن. وقال رئيس الوزراء شهباز إن قوات الأمن أمّنت أكثر من 950 شخصاً وإن نحو عشرين رهينة ما زالوا محتجزين (بيزنس ريكوردر). وأكدت شركة باريك وقوع هجوم على مشروع ريكو ديك وأنها تعمل مع السلطات المحلية.",
+     "summaryEn": "An attack on the Reko Diq project camp in Chagai, Balochistan, killed five people and three terrorists were killed, according to Pakistan Observer. Foreign nationals were reported among several people taken hostage. Prime Minister Shehbaz said security forces had secured over 950 people, with around two dozen hostages still held (Business Recorder). Barrick confirmed an attack occurred at the Reko Diq project and said it was working with local authorities.",
+     "updatedAt": 1796480326173
+    },
+    {
+     "affectsDubai": false,
+     "attachments": [],
+     "auto": "live",
+     "category": "conflict",
+     "country": "UA",
+     "createdAt": 1796480298631,
+     "date": "2026-12-05",
+     "headlineAr": "أوكرانيا تعلن ضرب منشآت روسية لإنتاج الذخيرة وتفيد باستهداف وحدة طائرات مسيّرة في بيرديانسك",
+     "headlineEn": "Ukraine says it struck Russian ammunition production facilities; also reports hit on Berdyansk drone unit",
+     "id": "fmriumex8dl3yotohxl1",
+     "link": "https://glavnoe.in.ua/en/news-en",
+     "severity": "low",
+     "source": "Ukraine Top News (glavnoe.in.ua); Monitor the Situation",
+     "summaryAr": "أكدت هيئة الأركان العامة الأوكرانية نتائج ضربات استهدفت إنتاج الذخيرة الروسي. وفي تطور منفصل، أفادت تقارير بأن قوات الدفاع الجنوبية ضربت مركز قيادة لوحدة روبيكون للطائرات المسيّرة في بيرديانسك المحتلة، وهو ادعاء غير مؤكد مصدره وسائل التواصل الاجتماعي.",
+     "summaryEn": "Ukraine's General Staff confirmed results of strikes on Russian ammunition production. Separately, Southern Defense Forces reportedly hit a Rubicon drone unit command post in occupied Berdyansk, an unverified claim sourced to social media.",
+     "updatedAt": 1796480298631
+    },
+    {
+     "affectsDubai": false,
+     "attachments": [],
+     "auto": "live",
+     "category": "conflict",
+     "country": "UA",
+     "createdAt": 1796480298162,
+     "date": "2026-12-05",
+     "headlineAr": "روسيا تطلق نحو 49 صاروخاً على أوكرانيا خلال الليل وتصيب محطة كانيف للطاقة الحرارية ومواقع في كييف",
+     "headlineEn": "Russia fires about 49 missiles at Ukraine overnight, hitting Kaniv power plant and Kyiv sites",
+     "id": "rd1s0s4ume83j8xenw3x",
+     "link": "https://monitor-the-situation.com/ukraine",
+     "severity": "high",
+     "source": "Monitor the Situation; Ukraine Top News (glavnoe.in.ua)",
+     "summaryAr": "أطلقت روسيا نحو 49 صاروخاً وطائرة مسيّرة، من بينها صواريخ Kh-101 وS-400 وزيركون وإسكندر-إم. وأفادت القوات الجوية الأوكرانية بإسقاط 25 صاروخ كروز من طراز Kh-101 و92 من أصل 123 طائرة مسيّرة، مع تسجيل إصابات في 36 موقعاً. وتضررت محطة كانيف للطاقة الحرارية وموقعان صناعيان في كييف، وقال الرئيس زيلينسكي إن أربعة أشخاص قُتلوا رغم إسقاط جميع صواريخ كروز.",
+     "summaryEn": "Russia launched roughly 49 missiles and drones, including Kh-101, S-400, Zircon and Iskander-M. Ukraine's Air Force says it shot down 25 Kh-101 cruise missiles and 92 of 123 drones, with hits recorded at 36 locations. The Kaniv Thermal Power Plant and two industrial sites in Kyiv were hit, and Zelenskyy said four people were killed although all cruise missiles were shot down.",
+     "updatedAt": 1796480298162
+    },
+    {
+     "affectsDubai": false,
+     "attachments": [],
+     "auto": "live",
+     "category": "conflict",
+     "country": "IR",
+     "createdAt": 1796480296888,
+     "date": "2026-12-05",
+     "headlineAr": "القيادة المركزية الأمريكية تدمر مسيّرة بحرية إيرانية ثانية لزرع الألغام في هرمز خلال أسبوع",
+     "headlineEn": "CENTCOM strikes second Iranian mine-laying sea drone in Hormuz within a week",
+     "id": "xb2kfn0k6dlrg0eg6fj6",
+     "link": "https://indianexpress.com/article/world/us-iran-war-live-updates-f-16-crashes-near-hormuz-tehran-renews-threat-oil-exports-shipping-pakistan-talks-latest-10992315/",
+     "severity": "high",
+     "source": "The Indian Express",
+     "summaryAr": "أعلنت القيادة المركزية الأمريكية أن قواتها دمرت مسيّرة بحرية إيرانية كانت تحاول زرع ألغام في مضيق هرمز. وأطلق الحرس الثوري المسيّرة من منطقة الساحل الأوسط لإيران. وأضافت القيادة أنها دمرت مسيّرة مماثلة في 29 نوفمبر.",
+     "summaryEn": "US Central Command said its forces struck an Iranian sea drone attempting to lay mines in the Strait of Hormuz. It was launched by the IRGC from Iran's central coastal region. CENTCOM said a similar drone was destroyed on November 29.",
+     "updatedAt": 1796480296888
+    },
+    {
+     "affectsDubai": false,
+     "attachments": [],
+     "auto": "live",
+     "category": "conflict",
+     "country": "IR",
+     "createdAt": 1796480296202,
+     "date": "2026-12-05",
+     "headlineAr": "تحطم مقاتلة أمريكية من طراز إف-16 قرب مضيق هرمز والبنتاغون يرجح إسقاطها من قبل إيران",
+     "headlineEn": "US F-16 crashes near Hormuz; Pentagon treats it as likely Iranian shootdown",
+     "id": "ligbyznyh4h6vy4dfa5e",
+     "link": "https://www.iranintl.com/en/liveblog/202612032147",
+     "severity": "high",
+     "source": "Iran International",
+     "summaryAr": "تحطمت مقاتلة أمريكية من طراز إف-16 قرب مضيق هرمز يوم الجمعة، وأنقذ قارب أمريكي مسيّر الطيار وفق صحيفة وول ستريت جورنال. وذكرت واشنطن بوست نقلاً عن مسؤول أمريكي أن البنتاغون يتعامل مع الحادث على أنه إسقاط محتمل من القوات الإيرانية بصاروخ أرض-جو. وقال الرئيس ترامب إن الطيار بخير وبحالة ممتازة وإن سبب التحطم غير معروف.",
+     "summaryEn": "A US F-16 went down near the Strait of Hormuz on Friday, and its pilot was rescued by an American unmanned boat, according to the Wall Street Journal. The Washington Post, citing a US official, reported that the Pentagon is treating the crash as a likely shootdown by Iranian forces using a surface-to-air missile. President Trump said the pilot was safe and in \"great shape\", and that the cause was unknown.",
+     "updatedAt": 1796480296202
+    },
+    {
+     "affectsDubai": false,
+     "attachments": [],
+     "auto": "live",
      "category": "diplomatic",
      "country": "IN",
      "createdAt": 1796437785782,
@@ -10779,20 +11027,20 @@
     }
    ],
    "part": 0,
-   "savedAt": 1796437789267,
+   "savedAt": 1796480339303,
    "week": "2026-11-30"
   }
  },
  "meta": {
   "update": {
-   "at": 1796437786620,
+   "at": 1796480346246,
    "auto": true,
    "by": "u_ME2urfKpw5utxQ731awcQw",
    "countries": 15,
-   "days": 7,
-   "failed": 0,
-   "total": 69,
-   "touched": 15
+   "days": 1,
+   "failed": 1,
+   "total": 6,
+   "touched": 14
   }
  },
  "reviews": {}
